@@ -444,6 +444,11 @@
     "name": "SZNS Labs, Inc.",
     "source": "Form D"
   },
+  "formd:000186670926000005": {
+    "first_seen": "2026-11-30",
+    "name": "Eighty Twenty One Inc.",
+    "source": "Form D"
+  },
   "formd:000187166126000001": {
     "first_seen": "2026-09-01",
     "name": "CivicPlus Holdings, LLC",
@@ -574,6 +579,11 @@
     "name": "Pathos AI, Inc.",
     "source": "Form D"
   },
+  "formd:000196820726000004": {
+    "first_seen": "2026-11-30",
+    "name": "ALLASTING CORP",
+    "source": "Form D"
+  },
   "formd:000196821226000005": {
     "first_seen": "2026-10-08",
     "name": "Fenix Space, Inc.",
@@ -672,6 +682,11 @@
   "formd:000201395826000004": {
     "first_seen": "2026-10-06",
     "name": "PDW Holdings, Inc.",
+    "source": "Form D"
+  },
+  "formd:000201743026000001": {
+    "first_seen": "2026-11-30",
+    "name": "Emporia Learning Inc.",
     "source": "Form D"
   },
   "formd:000201759226000002": {
@@ -984,6 +999,11 @@
     "name": "Eleven Wellness, Inc.",
     "source": "Form D"
   },
+  "formd:000208517526000001": {
+    "first_seen": "2026-11-30",
+    "name": "Garibaldi Resources Corp.",
+    "source": "Form D"
+  },
   "formd:000208519826000001": {
     "first_seen": "2026-07-24",
     "name": "Brimstone Grill Inc.",
@@ -1074,6 +1094,11 @@
     "name": "ClinTrial Research, Inc.",
     "source": "Form D"
   },
+  "formd:000210190226000002": {
+    "first_seen": "2026-11-30",
+    "name": "FormationQ, Inc.",
+    "source": "Form D"
+  },
   "formd:000210205926000001": {
     "first_seen": "2026-10-06",
     "name": "PrimoSure, LLC",
@@ -1117,6 +1142,16 @@
   "formd:000210630226000002": {
     "first_seen": "2026-11-19",
     "name": "EARTHX Ltd",
+    "source": "Form D"
+  },
+  "formd:000210926926000005": {
+    "first_seen": "2026-11-30",
+    "name": "Peppermist Co",
+    "source": "Form D"
+  },
+  "formd:000210926926000006": {
+    "first_seen": "2026-11-30",
+    "name": "Peppermist Co",
     "source": "Form D"
   },
   "formd:000210964326000003": {
@@ -1222,6 +1257,11 @@
   "formd:000212858526000002": {
     "first_seen": "2026-07-27",
     "name": "Blue Arbor Technologies, Inc.",
+    "source": "Form D"
+  },
+  "formd:000213044026000004": {
+    "first_seen": "2026-11-30",
+    "name": "Swarm Defense Technologies, Inc.",
     "source": "Form D"
   },
   "formd:000213071826000004": {
@@ -7724,6 +7764,31 @@
     "name": "GrittGene Therapeutics Inc.",
     "source": "Form D"
   },
+  "formd:000216727126000001": {
+    "first_seen": "2026-11-30",
+    "name": "SeatMate Social, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216734426000001": {
+    "first_seen": "2026-11-30",
+    "name": "Lymphatix, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216739026000002": {
+    "first_seen": "2026-11-30",
+    "name": "Public Impact Partners, LLC",
+    "source": "Form D"
+  },
+  "formd:000216739426000001": {
+    "first_seen": "2026-11-30",
+    "name": "Lawvek AI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216745526000001": {
+    "first_seen": "2026-11-30",
+    "name": "TLC Viridian Co-Invest LLC",
+    "source": "Form D"
+  },
   "yc:0security": {
     "first_seen": "2026-10-27",
     "name": "0.security",
@@ -8407,6 +8472,11 @@
   "yc:click": {
     "first_seen": "2026-08-06",
     "name": "Click",
+    "source": "YC"
+  },
+  "yc:clusy-inc": {
+    "first_seen": "2026-11-30",
+    "name": "Clusy Inc.",
     "source": "YC"
   },
   "yc:coarena": {

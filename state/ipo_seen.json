@@ -309,6 +309,11 @@
     "name": "SPLASH BEVERAGE GROUP, INC.",
     "stage": "Amending"
   },
+  "1554818": {
+    "first_seen": "2026-11-30",
+    "name": "AUDDIA INC.",
+    "stage": "Filed"
+  },
   "1558569": {
     "first_seen": "2026-07-24",
     "name": "iSpecimen Inc.",
@@ -547,6 +552,11 @@
   "1739174": {
     "first_seen": "2026-07-24",
     "name": "BiomX Inc.",
+    "stage": "Filed"
+  },
+  "1741489": {
+    "first_seen": "2026-11-30",
+    "name": "Elvictor Group, Inc.",
     "stage": "Filed"
   },
   "1745621": {
@@ -802,6 +812,11 @@
   "1849820": {
     "first_seen": "2026-11-13",
     "name": "Nauticus Robotics, Inc.",
+    "stage": "Filed"
+  },
+  "1850351": {
+    "first_seen": "2026-11-30",
+    "name": "Liftoff Mobile, Inc.",
     "stage": "Filed"
   },
   "1851491": {
@@ -1567,7 +1582,7 @@
   "2046370": {
     "first_seen": "2026-10-24",
     "name": "Uptrend Holdings Ltd",
-    "stage": "Amending"
+    "stage": "Priced/IPO"
   },
   "2046386": {
     "first_seen": "2026-11-16",
@@ -2042,6 +2057,11 @@
   "2092592": {
     "first_seen": "2026-10-24",
     "name": "Evernorth Holdings Inc.",
+    "stage": "Filed"
+  },
+  "2093101": {
+    "first_seen": "2026-11-30",
+    "name": "Atrium Therapeutics, Inc.",
     "stage": "Filed"
   },
   "2093536": {
@@ -3069,6 +3089,11 @@
     "name": "La Beaute Inc.",
     "stage": "Filed"
   },
+  "2152050": {
+    "first_seen": "2026-11-30",
+    "name": "Spirit SPAC Europa Acquisition Corp",
+    "stage": "Filed"
+  },
   "2152549": {
     "first_seen": "2026-10-30",
     "name": "Redwoods Acquisition Corp II",
@@ -3237,7 +3262,7 @@
   "832489": {
     "first_seen": "2026-09-18",
     "name": "GeoVax Labs, Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "839470": {
     "first_seen": "2026-11-14",
