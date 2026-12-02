@@ -324,6 +324,11 @@
     "name": "Tenon Medical, Inc.",
     "stage": "Priced/IPO"
   },
+  "1563568": {
+    "first_seen": "2026-12-02",
+    "name": "AZIO AI HOLDINGS, INC.",
+    "stage": "Filed"
+  },
   "1580149": {
     "first_seen": "2026-07-24",
     "name": "BIOVIE INC.",
@@ -738,6 +743,11 @@
     "first_seen": "2026-08-21",
     "name": "Aveanna Healthcare Holdings, Inc.",
     "stage": "Priced/IPO"
+  },
+  "1832487": {
+    "first_seen": "2026-12-02",
+    "name": "Guerrilla RF, Inc.",
+    "stage": "Filed"
   },
   "1834261": {
     "first_seen": "2026-11-17",
@@ -1732,7 +1742,7 @@
   "2066836": {
     "first_seen": "2026-11-21",
     "name": "Conexeu Sciences Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2067111": {
     "first_seen": "2026-07-24",
@@ -2163,6 +2173,11 @@
     "first_seen": "2026-07-25",
     "name": "Bluerock Acquisition Corp. II",
     "stage": "Priced/IPO"
+  },
+  "2098430": {
+    "first_seen": "2026-12-02",
+    "name": "Madison Air Solutions Corp",
+    "stage": "Filed"
   },
   "2098969": {
     "first_seen": "2026-08-19",
