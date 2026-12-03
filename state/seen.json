@@ -7384,6 +7384,11 @@
     "name": "Pickup Health, Inc.",
     "source": "Form D"
   },
+  "formd:000216542226000001": {
+    "first_seen": "2026-12-03",
+    "name": "Silhouette by Alexis LLC",
+    "source": "Form D"
+  },
   "formd:000216545926000001": {
     "first_seen": "2026-11-18",
     "name": "OnRails Technologies Inc.",
@@ -7494,6 +7499,11 @@
     "name": "Valor Scientific, Inc.",
     "source": "Form D"
   },
+  "formd:000216599526000001": {
+    "first_seen": "2026-12-03",
+    "name": "Critical AI Research, Inc.",
+    "source": "Form D"
+  },
   "formd:000216600126000002": {
     "first_seen": "2026-12-02",
     "name": "UMS Montcalm County URS Lithotripsy, LLC",
@@ -7522,6 +7532,11 @@
   "formd:000216607426000001": {
     "first_seen": "2026-11-24",
     "name": "US Strategic Resources, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216612226000001": {
+    "first_seen": "2026-12-03",
+    "name": "Digital Health Docs Holdings, Inc.",
     "source": "Form D"
   },
   "formd:000216612326000001": {
@@ -7699,6 +7714,11 @@
     "name": "PODGO, Inc.",
     "source": "Form D"
   },
+  "formd:000216673226000001": {
+    "first_seen": "2026-12-03",
+    "name": "LCP Salt Lake City, LLC",
+    "source": "Form D"
+  },
   "formd:000216673826000001": {
     "first_seen": "2026-11-27",
     "name": "RightHoldings Group Inc.",
@@ -7759,9 +7779,19 @@
     "name": "We Are Out There Ltd Liability Co",
     "source": "Form D"
   },
+  "formd:000216694226000001": {
+    "first_seen": "2026-12-03",
+    "name": "Absidian Bio, Inc.",
+    "source": "Form D"
+  },
   "formd:000216696026000001": {
     "first_seen": "2026-12-02",
     "name": "Lossless Ltd Liability Co",
+    "source": "Form D"
+  },
+  "formd:000216698826000001": {
+    "first_seen": "2026-12-03",
+    "name": "AquaX Technologies LLC",
     "source": "Form D"
   },
   "formd:000216698926000001": {
@@ -7824,6 +7854,11 @@
     "name": "SeatMate Social, Inc.",
     "source": "Form D"
   },
+  "formd:000216733826000001": {
+    "first_seen": "2026-12-03",
+    "name": "Crux AI Management Aggregator, LLC",
+    "source": "Form D"
+  },
   "formd:000216734426000001": {
     "first_seen": "2026-11-30",
     "name": "Lymphatix, Inc.",
@@ -7859,6 +7894,11 @@
     "name": "TLC Viridian Co-Invest LLC",
     "source": "Form D"
   },
+  "formd:000216747126000001": {
+    "first_seen": "2026-12-03",
+    "name": "Traversal Health, Inc.",
+    "source": "Form D"
+  },
   "formd:000216751126000001": {
     "first_seen": "2026-12-02",
     "name": "Gydeon Inc.",
@@ -7879,9 +7919,54 @@
     "name": "GreyHaven Labs Inc.",
     "source": "Form D"
   },
+  "formd:000216764426000003": {
+    "first_seen": "2026-12-03",
+    "name": "GreyHaven Labs Inc.",
+    "source": "Form D"
+  },
   "formd:000216774526000001": {
     "first_seen": "2026-12-02",
     "name": "BLINKTV INC",
+    "source": "Form D"
+  },
+  "formd:000216777726000001": {
+    "first_seen": "2026-12-03",
+    "name": "Aethera House, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216778326000001": {
+    "first_seen": "2026-12-03",
+    "name": "Super Protocol Corp.",
+    "source": "Form D"
+  },
+  "formd:000216783926000001": {
+    "first_seen": "2026-12-03",
+    "name": "EraDrive, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216786926000001": {
+    "first_seen": "2026-12-03",
+    "name": "Toyon AI Inc.",
+    "source": "Form D"
+  },
+  "formd:000216787726000001": {
+    "first_seen": "2026-12-03",
+    "name": "Illiquid Solutions Group Inc.",
+    "source": "Form D"
+  },
+  "formd:000216789426000001": {
+    "first_seen": "2026-12-03",
+    "name": "Bath City Holding Co",
+    "source": "Form D"
+  },
+  "formd:000216795026000002": {
+    "first_seen": "2026-12-03",
+    "name": "Goals Finance Inc",
+    "source": "Form D"
+  },
+  "formd:000216808026000001": {
+    "first_seen": "2026-12-03",
+    "name": "Phil My Bin LLC",
     "source": "Form D"
   },
   "yc:0security": {
@@ -7972,6 +8057,11 @@
   "yc:agentphone": {
     "first_seen": "2026-07-24",
     "name": "AgentPhone",
+    "source": "YC"
+  },
+  "yc:agentweb": {
+    "first_seen": "2026-12-03",
+    "name": "AgentWeb",
     "source": "YC"
   },
   "yc:ageospatial": {
@@ -9029,6 +9119,11 @@
     "name": "Foaster",
     "source": "YC"
   },
+  "yc:folsom-ai": {
+    "first_seen": "2026-12-03",
+    "name": "Folsom AI",
+    "source": "YC"
+  },
   "yc:foreshadow-industries": {
     "first_seen": "2026-11-20",
     "name": "Foreshadow Industries",
@@ -9372,6 +9467,11 @@
   "yc:infera": {
     "first_seen": "2026-07-24",
     "name": "Infera",
+    "source": "YC"
+  },
+  "yc:infinilearn": {
+    "first_seen": "2026-12-03",
+    "name": "Infinilearn",
     "source": "YC"
   },
   "yc:inflection-space-systems": {
@@ -9794,6 +9894,11 @@
     "name": "Mass Magnetics",
     "source": "YC"
   },
+  "yc:melso": {
+    "first_seen": "2026-12-03",
+    "name": "Melso",
+    "source": "YC"
+  },
   "yc:melty-gg": {
     "first_seen": "2026-10-06",
     "name": "Melty",
@@ -9992,6 +10097,11 @@
   "yc:noril1": {
     "first_seen": "2026-07-24",
     "name": "Nori",
+    "source": "YC"
+  },
+  "yc:nutation-research": {
+    "first_seen": "2026-12-03",
+    "name": "Nutation Research",
     "source": "YC"
   },
   "yc:nuum-robotics": {
@@ -10452,6 +10562,11 @@
   "yc:proto": {
     "first_seen": "2026-10-31",
     "name": "Proto",
+    "source": "YC"
+  },
+  "yc:protoflow-ai": {
+    "first_seen": "2026-12-03",
+    "name": "ProtoFlow AI",
     "source": "YC"
   },
   "yc:prototypingio": {
