@@ -7389,6 +7389,11 @@
     "name": "Silhouette by Alexis LLC",
     "source": "Form D"
   },
+  "formd:000216544326000001": {
+    "first_seen": "2026-12-04",
+    "name": "State of Stick, Co. Inc.",
+    "source": "Form D"
+  },
   "formd:000216545926000001": {
     "first_seen": "2026-11-18",
     "name": "OnRails Technologies Inc.",
@@ -7749,6 +7754,11 @@
     "name": "Ocreda, Inc.",
     "source": "Form D"
   },
+  "formd:000216686126000001": {
+    "first_seen": "2026-12-04",
+    "name": "Alon Technologies Inc.",
+    "source": "Form D"
+  },
   "formd:000216690526000001": {
     "first_seen": "2026-11-27",
     "name": "Bible Bricks Studios LLC",
@@ -7799,6 +7809,11 @@
     "name": "Fynancial, Inc.",
     "source": "Form D"
   },
+  "formd:000216699626000001": {
+    "first_seen": "2026-12-04",
+    "name": "Brine AI, Inc.",
+    "source": "Form D"
+  },
   "formd:000216700126000001": {
     "first_seen": "2026-11-26",
     "name": "AgnitioAI Technologies, Inc.",
@@ -7847,6 +7862,11 @@
   "formd:000216717826000001": {
     "first_seen": "2026-12-02",
     "name": "Animas Corporation/DE",
+    "source": "Form D"
+  },
+  "formd:000216726626000002": {
+    "first_seen": "2026-12-04",
+    "name": "Kihana, Inc.",
     "source": "Form D"
   },
   "formd:000216727126000001": {
@@ -7909,6 +7929,21 @@
     "name": "Forca Foods LLC",
     "source": "Form D"
   },
+  "formd:000216756726000001": {
+    "first_seen": "2026-12-04",
+    "name": "BRAINavigation, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216759826000001": {
+    "first_seen": "2026-12-04",
+    "name": "DATAMIND AUDIO LTD",
+    "source": "Form D"
+  },
+  "formd:000216760926000001": {
+    "first_seen": "2026-12-04",
+    "name": "WellSort, Inc.",
+    "source": "Form D"
+  },
   "formd:000216762226000001": {
     "first_seen": "2026-12-02",
     "name": "Clema Inc.",
@@ -7964,9 +7999,74 @@
     "name": "Goals Finance Inc",
     "source": "Form D"
   },
+  "formd:000216795526000001": {
+    "first_seen": "2026-12-04",
+    "name": "Cornerstone Research Group, LLC",
+    "source": "Form D"
+  },
+  "formd:000216803926000001": {
+    "first_seen": "2026-12-04",
+    "name": "Seraphim Holdings Ltd",
+    "source": "Form D"
+  },
   "formd:000216808026000001": {
     "first_seen": "2026-12-03",
     "name": "Phil My Bin LLC",
+    "source": "Form D"
+  },
+  "formd:000216818426000001": {
+    "first_seen": "2026-12-04",
+    "name": "Keyz, LLC",
+    "source": "Form D"
+  },
+  "formd:000216822826000001": {
+    "first_seen": "2026-12-04",
+    "name": "Barkley Home LLC",
+    "source": "Form D"
+  },
+  "formd:000216828326000001": {
+    "first_seen": "2026-12-04",
+    "name": "Renoverse AI, Corp",
+    "source": "Form D"
+  },
+  "formd:000216836726000001": {
+    "first_seen": "2026-12-04",
+    "name": "PetraGen, LLC",
+    "source": "Form D"
+  },
+  "formd:000216837726000001": {
+    "first_seen": "2026-12-04",
+    "name": "Direct Action LRF LLC",
+    "source": "Form D"
+  },
+  "formd:000216841026000001": {
+    "first_seen": "2026-12-04",
+    "name": "Adelphi Metals Inc.",
+    "source": "Form D"
+  },
+  "formd:000216842526000001": {
+    "first_seen": "2026-12-04",
+    "name": "Drink Plural LLC",
+    "source": "Form D"
+  },
+  "formd:000216842626000001": {
+    "first_seen": "2026-12-04",
+    "name": "Bridge Readiness LLC",
+    "source": "Form D"
+  },
+  "formd:000216842826000001": {
+    "first_seen": "2026-12-04",
+    "name": "Novara Materials, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216846326000001": {
+    "first_seen": "2026-12-04",
+    "name": "ExtRNA, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216857526000001": {
+    "first_seen": "2026-12-04",
+    "name": "MemVerge, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
