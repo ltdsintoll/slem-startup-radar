@@ -7759,6 +7759,11 @@
     "name": "Alon Technologies Inc.",
     "source": "Form D"
   },
+  "formd:000216689526000001": {
+    "first_seen": "2026-12-05",
+    "name": "HG Industrial 2026, LLC",
+    "source": "Form D"
+  },
   "formd:000216690526000001": {
     "first_seen": "2026-11-27",
     "name": "Bible Bricks Studios LLC",
@@ -7807,6 +7812,11 @@
   "formd:000216698926000001": {
     "first_seen": "2026-11-26",
     "name": "Fynancial, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216699426000001": {
+    "first_seen": "2026-12-05",
+    "name": "AppEmbrace, Inc.",
     "source": "Form D"
   },
   "formd:000216699626000001": {
@@ -7889,6 +7899,11 @@
     "name": "X1 Wealth Technologies, Inc.",
     "source": "Form D"
   },
+  "formd:000216738426000001": {
+    "first_seen": "2026-12-05",
+    "name": "Symbiosis Technologies, Inc.",
+    "source": "Form D"
+  },
   "formd:000216739026000002": {
     "first_seen": "2026-11-30",
     "name": "Public Impact Partners, LLC",
@@ -7959,6 +7974,11 @@
     "name": "GreyHaven Labs Inc.",
     "source": "Form D"
   },
+  "formd:000216767126000001": {
+    "first_seen": "2026-12-05",
+    "name": "Recast Systems Inc.",
+    "source": "Form D"
+  },
   "formd:000216774526000001": {
     "first_seen": "2026-12-02",
     "name": "BLINKTV INC",
@@ -8009,9 +8029,29 @@
     "name": "Seraphim Holdings Ltd",
     "source": "Form D"
   },
+  "formd:000216805326000001": {
+    "first_seen": "2026-12-05",
+    "name": "Ritual Sauna Club LLC",
+    "source": "Form D"
+  },
   "formd:000216808026000001": {
     "first_seen": "2026-12-03",
     "name": "Phil My Bin LLC",
+    "source": "Form D"
+  },
+  "formd:000216813826000002": {
+    "first_seen": "2026-12-05",
+    "name": "NanoClear Technologies, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216813926000001": {
+    "first_seen": "2026-12-05",
+    "name": "Adara Therapeutics, LLC",
+    "source": "Form D"
+  },
+  "formd:000216817326000001": {
+    "first_seen": "2026-12-05",
+    "name": "High Country Crane & Rigging GP, LLC",
     "source": "Form D"
   },
   "formd:000216818426000001": {
@@ -8039,9 +8079,19 @@
     "name": "Direct Action LRF LLC",
     "source": "Form D"
   },
+  "formd:000216840226000001": {
+    "first_seen": "2026-12-05",
+    "name": "Clarus Labs, Inc.",
+    "source": "Form D"
+  },
   "formd:000216841026000001": {
     "first_seen": "2026-12-04",
     "name": "Adelphi Metals Inc.",
+    "source": "Form D"
+  },
+  "formd:000216841826000001": {
+    "first_seen": "2026-12-05",
+    "name": "EDGEBOT Corp",
     "source": "Form D"
   },
   "formd:000216842526000001": {
@@ -8059,6 +8109,11 @@
     "name": "Novara Materials, Inc.",
     "source": "Form D"
   },
+  "formd:000216844726000001": {
+    "first_seen": "2026-12-05",
+    "name": "Baseline Quantum, Inc.",
+    "source": "Form D"
+  },
   "formd:000216846326000001": {
     "first_seen": "2026-12-04",
     "name": "ExtRNA, Inc.",
@@ -8067,6 +8122,21 @@
   "formd:000216857526000001": {
     "first_seen": "2026-12-04",
     "name": "MemVerge, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216858826000001": {
+    "first_seen": "2026-12-05",
+    "name": "PacePoint Medical Inc.",
+    "source": "Form D"
+  },
+  "formd:000216863426000001": {
+    "first_seen": "2026-12-05",
+    "name": "Plexera Networks, Inc",
+    "source": "Form D"
+  },
+  "formd:000216868326000001": {
+    "first_seen": "2026-12-05",
+    "name": "BigRiver Systems, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -8692,6 +8762,11 @@
   "yc:cesara": {
     "first_seen": "2026-10-21",
     "name": "Cesara",
+    "source": "YC"
+  },
+  "yc:championeffect": {
+    "first_seen": "2026-12-05",
+    "name": "ChampionEffect",
     "source": "YC"
   },
   "yc:championeffect-inc": {
@@ -10084,6 +10159,11 @@
     "name": "Modern",
     "source": "YC"
   },
+  "yc:mogura": {
+    "first_seen": "2026-12-05",
+    "name": "Mogura",
+    "source": "YC"
+  },
   "yc:molagri": {
     "first_seen": "2026-07-24",
     "name": "Molagri",
@@ -10742,6 +10822,11 @@
   "yc:realpact": {
     "first_seen": "2026-07-24",
     "name": "RealPact",
+    "source": "YC"
+  },
+  "yc:reason": {
+    "first_seen": "2026-12-05",
+    "name": "Reason",
     "source": "YC"
   },
   "yc:reason-machines": {

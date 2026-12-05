@@ -752,7 +752,7 @@
   "1832487": {
     "first_seen": "2026-12-02",
     "name": "Guerrilla RF, Inc.",
-    "stage": "Filed"
+    "stage": "Priced/IPO"
   },
   "1834261": {
     "first_seen": "2026-11-17",
@@ -1112,6 +1112,11 @@
   "1937891": {
     "first_seen": "2026-10-23",
     "name": "AMC Robotics Corp",
+    "stage": "Filed"
+  },
+  "1938569": {
+    "first_seen": "2026-12-05",
+    "name": "Palomino Laboratories Inc.",
     "stage": "Filed"
   },
   "1938570": {
@@ -2322,7 +2327,7 @@
   "2107904": {
     "first_seen": "2026-11-24",
     "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2108121": {
     "first_seen": "2026-08-08",
@@ -2373,6 +2378,11 @@
     "first_seen": "2026-08-07",
     "name": "SIYATA PTT",
     "stage": "Amending"
+  },
+  "2110105": {
+    "first_seen": "2026-12-05",
+    "name": "Quantinuum Inc.",
+    "stage": "Filed"
   },
   "2110117": {
     "first_seen": "2026-07-24",
@@ -2772,7 +2782,7 @@
   "2133939": {
     "first_seen": "2026-09-10",
     "name": "Football Manager SPAC Inc.",
-    "stage": "Amending"
+    "stage": "Priced/IPO"
   },
   "2134090": {
     "first_seen": "2026-08-25",
@@ -2812,7 +2822,7 @@
   "2136246": {
     "first_seen": "2026-11-07",
     "name": "BEHNEH Ltd",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2136360": {
     "first_seen": "2026-07-24",
@@ -3254,9 +3264,24 @@
     "name": "American Barrick Gold Corp",
     "stage": "Filed"
   },
+  "2166322": {
+    "first_seen": "2026-12-05",
+    "name": "Card Edge Technology, Inc.",
+    "stage": "Filed"
+  },
+  "2166606": {
+    "first_seen": "2026-12-05",
+    "name": "Fidelity NEAR Fund",
+    "stage": "Filed"
+  },
   "2166611": {
     "first_seen": "2026-11-26",
     "name": "Fidelity Chainlink Fund",
+    "stage": "Filed"
+  },
+  "2166612": {
+    "first_seen": "2026-12-05",
+    "name": "Fidelity Hyperliquid Fund",
     "stage": "Filed"
   },
   "351998": {

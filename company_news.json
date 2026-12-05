@@ -2,8 +2,33 @@
   "1045810": {
     "ticker": "NVDA",
     "company": "NVIDIA CORP",
-    "articles": [],
-    "source": "no-data"
+    "articles": [
+      {
+        "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
+        "url": "https://www.midweekherald.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
+        "domain": "midweekherald.co.uk",
+        "date": "2026-12-05",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Beyond Nvidia , Democrats set their sights on preventing AI worst harms – Butler Eagle",
+        "url": "https://www.butlereagle.com/20261205/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
+        "domain": "butlereagle.com",
+        "date": "2026-12-05",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Huang Way : Dems May Use Nvidia to Impeach Trump | NewsRadio 740 KTRH | KTRH Local Houston and Texas News",
+        "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-03-huang-way-dems-may-use-nvidia-to-impeach-trump/",
+        "domain": "ktrh.iheart.com",
+        "date": "2026-12-04",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      }
+    ],
+    "source": "gdelt"
   },
   "1321655": {
     "ticker": "PLTR",
