@@ -9019,6 +9019,11 @@
     "name": "Deploy",
     "source": "YC"
   },
+  "yc:deploy-robotics": {
+    "first_seen": "2026-12-06",
+    "name": "Deploy Robotics",
+    "source": "YC"
+  },
   "yc:derya": {
     "first_seen": "2026-07-24",
     "name": "Derya",
@@ -9287,6 +9292,11 @@
   "yc:flowscope": {
     "first_seen": "2026-07-24",
     "name": "flowscope",
+    "source": "YC"
+  },
+  "yc:fluid": {
+    "first_seen": "2026-12-06",
+    "name": "Fluid",
     "source": "YC"
   },
   "yc:foaster": {
