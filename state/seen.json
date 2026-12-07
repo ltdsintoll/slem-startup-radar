@@ -384,6 +384,11 @@
     "name": "Compact Medical Inc.",
     "source": "Form D"
   },
+  "formd:000179700826000001": {
+    "first_seen": "2026-12-07",
+    "name": "RaySecur Inc.",
+    "source": "Form D"
+  },
   "formd:000180569826000001": {
     "first_seen": "2026-10-06",
     "name": "EIKONOKLASTES THERAPEUTICS, INC.",
@@ -564,6 +569,11 @@
     "name": "Numem Inc.",
     "source": "Form D"
   },
+  "formd:000196510926000001": {
+    "first_seen": "2026-12-07",
+    "name": "VitriVax, Inc.",
+    "source": "Form D"
+  },
   "formd:000196783826000001": {
     "first_seen": "2026-10-28",
     "name": "EIWA HOLDINGS CORP",
@@ -682,6 +692,11 @@
   "formd:000201395826000004": {
     "first_seen": "2026-10-06",
     "name": "PDW Holdings, Inc.",
+    "source": "Form D"
+  },
+  "formd:000201541926000001": {
+    "first_seen": "2026-12-07",
+    "name": "Osheru, Inc.",
     "source": "Form D"
   },
   "formd:000201743026000001": {
@@ -827,6 +842,11 @@
   "formd:000205561026000003": {
     "first_seen": "2026-09-04",
     "name": "Visalaw Ventures, Inc.",
+    "source": "Form D"
+  },
+  "formd:000205587726000003": {
+    "first_seen": "2026-12-07",
+    "name": "PowerBox Technology Inc.",
     "source": "Form D"
   },
   "formd:000205753426000003": {
@@ -1154,6 +1174,11 @@
     "name": "Peppermist Co",
     "source": "Form D"
   },
+  "formd:000210960826000007": {
+    "first_seen": "2026-12-07",
+    "name": "PlayerSense Systems, Inc.",
+    "source": "Form D"
+  },
   "formd:000210964326000003": {
     "first_seen": "2026-07-24",
     "name": "Embold Therapeutics, Inc.",
@@ -1192,6 +1217,11 @@
   "formd:000211304426000002": {
     "first_seen": "2026-07-28",
     "name": "DoneCast, Inc.",
+    "source": "Form D"
+  },
+  "formd:000211340426000002": {
+    "first_seen": "2026-12-07",
+    "name": "Rhofin Inc.",
     "source": "Form D"
   },
   "formd:000211399826000002": {
@@ -6184,6 +6214,11 @@
     "name": "Mist Design Inc",
     "source": "Form D"
   },
+  "formd:000216143126000001": {
+    "first_seen": "2026-12-07",
+    "name": "VelociTx I, a series of Capitalize Investments LLC",
+    "source": "Form D"
+  },
   "formd:000216149326000001": {
     "first_seen": "2026-10-24",
     "name": "Welara Capital Partners LLC Series 10",
@@ -6197,6 +6232,11 @@
   "formd:000216151126000001": {
     "first_seen": "2026-10-31",
     "name": "Padua High Ltd Liability Co",
+    "source": "Form D"
+  },
+  "formd:000216151226000002": {
+    "first_seen": "2026-12-07",
+    "name": "Kestrel Defense Systems Inc.",
     "source": "Form D"
   },
   "formd:000216151926000001": {
@@ -6382,6 +6422,11 @@
   "formd:000216198026000001": {
     "first_seen": "2026-11-09",
     "name": "Ubicloud Inc.",
+    "source": "Form D"
+  },
+  "formd:000216198126000001": {
+    "first_seen": "2026-12-07",
+    "name": "SMART Tire Company, Inc. I, a series of Capitalize Investments LLC",
     "source": "Form D"
   },
   "formd:000216201526000001": {
@@ -7874,6 +7919,11 @@
     "name": "Animas Corporation/DE",
     "source": "Form D"
   },
+  "formd:000216722726000001": {
+    "first_seen": "2026-12-07",
+    "name": "MORETOMORROW LLC",
+    "source": "Form D"
+  },
   "formd:000216726626000002": {
     "first_seen": "2026-12-04",
     "name": "Kihana, Inc.",
@@ -7974,6 +8024,11 @@
     "name": "GreyHaven Labs Inc.",
     "source": "Form D"
   },
+  "formd:000216766826000001": {
+    "first_seen": "2026-12-07",
+    "name": "Sierra Madre Systems, Inc.",
+    "source": "Form D"
+  },
   "formd:000216767126000001": {
     "first_seen": "2026-12-05",
     "name": "Recast Systems Inc.",
@@ -8007,6 +8062,11 @@
   "formd:000216787726000001": {
     "first_seen": "2026-12-03",
     "name": "Illiquid Solutions Group Inc.",
+    "source": "Form D"
+  },
+  "formd:000216788626000001": {
+    "first_seen": "2026-12-07",
+    "name": "Internet Racing League, Inc.",
     "source": "Form D"
   },
   "formd:000216789426000001": {
@@ -8117,6 +8177,11 @@
   "formd:000216846326000001": {
     "first_seen": "2026-12-04",
     "name": "ExtRNA, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216857026000001": {
+    "first_seen": "2026-12-07",
+    "name": "Intelligent Talking Dog LLC",
     "source": "Form D"
   },
   "formd:000216857526000001": {
