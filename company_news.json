@@ -2,33 +2,8 @@
   "1045810": {
     "ticker": "NVDA",
     "company": "NVIDIA CORP",
-    "articles": [
-      {
-        "title": "Nvidia boss says  I dont know  more than 120 times during closed - door interview",
-        "url": "https://www.midweekherald.co.uk/news/national/26791518.nvidia-boss-says-i-dont-know-120-times-closed-door-interview/",
-        "domain": "midweekherald.co.uk",
-        "date": "2026-12-05",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Beyond Nvidia , Democrats set their sights on preventing AI worst harms – Butler Eagle",
-        "url": "https://www.butlereagle.com/20261205/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
-        "domain": "butlereagle.com",
-        "date": "2026-12-05",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Huang Way : Dems May Use Nvidia to Impeach Trump | NewsRadio 740 KTRH | KTRH Local Houston and Texas News",
-        "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-03-huang-way-dems-may-use-nvidia-to-impeach-trump/",
-        "domain": "ktrh.iheart.com",
-        "date": "2026-12-04",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      }
-    ],
-    "source": "gdelt"
+    "articles": [],
+    "source": "no-data"
   },
   "1321655": {
     "ticker": "PLTR",
@@ -45,7 +20,24 @@
   "320193": {
     "ticker": "AAPL",
     "company": "Apple Inc.",
-    "articles": [],
-    "source": "no-data"
+    "articles": [
+      {
+        "title": "Apple TV 4K ( 2026 ) Review : Is This Apple Best Streaming Device Yet ? ",
+        "url": "https://www.sakshipost.com/news/technology/apple-tv-4k-2026-review-apples-best-streaming-device-yet-483863",
+        "domain": "sakshipost.com",
+        "date": "2026-12-07",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Apple TV Near - Perfect 4 - Part Sci - Fi Series Is a Masterclass in Worldbuilding",
+        "url": "https://collider.com/foundation-apple-tv-sci-fi-genetic-dynasty-worldbuilding-masterclass/",
+        "domain": "collider.com",
+        "date": "2026-12-06",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      }
+    ],
+    "source": "gdelt"
   }
 }

@@ -587,7 +587,7 @@
   "1756064": {
     "first_seen": "2026-07-24",
     "name": "Our Bond, Inc.",
-    "stage": "Filed"
+    "stage": "Priced/IPO"
   },
   "1759186": {
     "first_seen": "2026-07-24",
@@ -962,7 +962,7 @@
   "1888014": {
     "first_seen": "2026-10-02",
     "name": "AKANDA CORP.",
-    "stage": "Amending"
+    "stage": "Priced/IPO"
   },
   "1889123": {
     "first_seen": "2026-09-19",
@@ -1737,7 +1737,7 @@
   "2064307": {
     "first_seen": "2026-11-21",
     "name": "ContextLogic Holdings Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2064551": {
     "first_seen": "2026-07-28",
@@ -3299,6 +3299,11 @@
     "name": "DATA I/O CORP",
     "stage": "Amending"
   },
+  "64463": {
+    "first_seen": "2026-12-08",
+    "name": "Soluna Holdings, Inc",
+    "stage": "Filed"
+  },
   "709283": {
     "first_seen": "2026-07-24",
     "name": "QUANTUM CORP /DE/",
@@ -3342,7 +3347,7 @@
   "832489": {
     "first_seen": "2026-09-18",
     "name": "GeoVax Labs, Inc.",
-    "stage": "Amending"
+    "stage": "Priced/IPO"
   },
   "839470": {
     "first_seen": "2026-11-14",

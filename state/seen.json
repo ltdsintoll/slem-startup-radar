@@ -6324,6 +6324,11 @@
     "name": "Caplens Corp",
     "source": "Form D"
   },
+  "formd:000216177826000002": {
+    "first_seen": "2026-12-08",
+    "name": "Nadhi AI, Inc.",
+    "source": "Form D"
+  },
   "formd:000216180026000001": {
     "first_seen": "2026-11-27",
     "name": "Ube, Inc. /DE",
@@ -7099,6 +7104,11 @@
     "name": "Duck Island Project LLC",
     "source": "Form D"
   },
+  "formd:000216409226000001": {
+    "first_seen": "2026-12-08",
+    "name": "Whirring, Inc.",
+    "source": "Form D"
+  },
   "formd:000216409326000001": {
     "first_seen": "2026-11-10",
     "name": "Flip Flow HQ Inc",
@@ -7414,6 +7424,11 @@
     "name": "Life Imapct Partners 9 LLC",
     "source": "Form D"
   },
+  "formd:000216528526000001": {
+    "first_seen": "2026-12-08",
+    "name": "NVI Therapeutics, Inc.",
+    "source": "Form D"
+  },
   "formd:000216532726000001": {
     "first_seen": "2026-11-21",
     "name": "GMP Pro Technologies LLC",
@@ -7667,6 +7682,11 @@
   "formd:000216650026000001": {
     "first_seen": "2026-12-02",
     "name": "Schaefer Brush Holdco, LLC",
+    "source": "Form D"
+  },
+  "formd:000216650626000001": {
+    "first_seen": "2026-12-08",
+    "name": "PCM GL Holdings, LP",
     "source": "Form D"
   },
   "formd:000216657426000001": {
@@ -8109,6 +8129,11 @@
     "name": "Adara Therapeutics, LLC",
     "source": "Form D"
   },
+  "formd:000216815526000001": {
+    "first_seen": "2026-12-08",
+    "name": "Osisko Critical Minerals Corp",
+    "source": "Form D"
+  },
   "formd:000216817326000001": {
     "first_seen": "2026-12-05",
     "name": "High Country Crane & Rigging GP, LLC",
@@ -8202,6 +8227,36 @@
   "formd:000216868326000001": {
     "first_seen": "2026-12-05",
     "name": "BigRiver Systems, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216886326000001": {
+    "first_seen": "2026-12-08",
+    "name": "Ossura Medical Device Co.",
+    "source": "Form D"
+  },
+  "formd:000216886626000001": {
+    "first_seen": "2026-12-08",
+    "name": "True North 450, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216889826000001": {
+    "first_seen": "2026-12-08",
+    "name": "Vinetic, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216894926000001": {
+    "first_seen": "2026-12-08",
+    "name": "SynaptixSchedule INC",
+    "source": "Form D"
+  },
+  "formd:000216896726000001": {
+    "first_seen": "2026-12-08",
+    "name": "Map Marketing & Consulting",
+    "source": "Form D"
+  },
+  "formd:000216898126000001": {
+    "first_seen": "2026-12-08",
+    "name": "Deterministic Machines, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -9812,6 +9867,11 @@
   "yc:jo": {
     "first_seen": "2026-07-24",
     "name": "jo",
+    "source": "YC"
+  },
+  "yc:jog": {
+    "first_seen": "2026-12-08",
+    "name": "Jog",
     "source": "YC"
   },
   "yc:joinmarble": {
