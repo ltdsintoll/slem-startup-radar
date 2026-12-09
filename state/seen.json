@@ -7624,6 +7624,11 @@
     "name": "Population Stewardship 01-06 LLC",
     "source": "Form D"
   },
+  "formd:000216630326000001": {
+    "first_seen": "2026-12-09",
+    "name": "Gaingels Sailplane 26 LLC",
+    "source": "Form D"
+  },
   "formd:000216630526000001": {
     "first_seen": "2026-11-21",
     "name": "Ampera, Inc. /GA",
@@ -7652,6 +7657,11 @@
   "formd:000216641126000001": {
     "first_seen": "2026-11-27",
     "name": "Avectic Corp",
+    "source": "Form D"
+  },
+  "formd:000216641626000001": {
+    "first_seen": "2026-12-09",
+    "name": "Reputable Labs, Inc.",
     "source": "Form D"
   },
   "formd:000216643426000001": {
@@ -8019,6 +8029,11 @@
     "name": "BRAINavigation, Inc.",
     "source": "Form D"
   },
+  "formd:000216759226000001": {
+    "first_seen": "2026-12-09",
+    "name": "Vound AI Inc.",
+    "source": "Form D"
+  },
   "formd:000216759826000001": {
     "first_seen": "2026-12-04",
     "name": "DATAMIND AUDIO LTD",
@@ -8144,6 +8159,11 @@
     "name": "Keyz, LLC",
     "source": "Form D"
   },
+  "formd:000216819226000001": {
+    "first_seen": "2026-12-09",
+    "name": "Black Pearl Group Ltd",
+    "source": "Form D"
+  },
   "formd:000216822826000001": {
     "first_seen": "2026-12-04",
     "name": "Barkley Home LLC",
@@ -8152,6 +8172,11 @@
   "formd:000216828326000001": {
     "first_seen": "2026-12-04",
     "name": "Renoverse AI, Corp",
+    "source": "Form D"
+  },
+  "formd:000216836426000001": {
+    "first_seen": "2026-12-09",
+    "name": "Latin Explore Inc.",
     "source": "Form D"
   },
   "formd:000216836726000001": {
@@ -8219,14 +8244,44 @@
     "name": "PacePoint Medical Inc.",
     "source": "Form D"
   },
+  "formd:000216863226000001": {
+    "first_seen": "2026-12-09",
+    "name": "Wager Lab Inc.",
+    "source": "Form D"
+  },
   "formd:000216863426000001": {
     "first_seen": "2026-12-05",
     "name": "Plexera Networks, Inc",
     "source": "Form D"
   },
+  "formd:000216866326000001": {
+    "first_seen": "2026-12-09",
+    "name": "Epiphany AI Corp",
+    "source": "Form D"
+  },
   "formd:000216868326000001": {
     "first_seen": "2026-12-05",
     "name": "BigRiver Systems, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216870226000001": {
+    "first_seen": "2026-12-09",
+    "name": "Maverick Management Aggregator LLC",
+    "source": "Form D"
+  },
+  "formd:000216871326000001": {
+    "first_seen": "2026-12-09",
+    "name": "Hedgerow AI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216877526000001": {
+    "first_seen": "2026-12-09",
+    "name": "Nameplate Inc.",
+    "source": "Form D"
+  },
+  "formd:000216883726000001": {
+    "first_seen": "2026-12-09",
+    "name": "Bevrly Inc.",
     "source": "Form D"
   },
   "formd:000216886326000001": {
@@ -8244,9 +8299,19 @@
     "name": "Vinetic, Inc.",
     "source": "Form D"
   },
+  "formd:000216894726000001": {
+    "first_seen": "2026-12-09",
+    "name": "Hydro Acquisition LLC",
+    "source": "Form D"
+  },
   "formd:000216894926000001": {
     "first_seen": "2026-12-08",
     "name": "SynaptixSchedule INC",
+    "source": "Form D"
+  },
+  "formd:000216895126000001": {
+    "first_seen": "2026-12-09",
+    "name": "Khora Audio, Inc.",
     "source": "Form D"
   },
   "formd:000216896726000001": {
@@ -8257,6 +8322,36 @@
   "formd:000216898126000001": {
     "first_seen": "2026-12-08",
     "name": "Deterministic Machines, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216904026000001": {
+    "first_seen": "2026-12-09",
+    "name": "Rhetoric Intelligence, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216908326000001": {
+    "first_seen": "2026-12-09",
+    "name": "Dotly, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216919426000001": {
+    "first_seen": "2026-12-09",
+    "name": "Wear Kinn, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216922226000001": {
+    "first_seen": "2026-12-09",
+    "name": "Cimpleit Technologies Inc.",
+    "source": "Form D"
+  },
+  "formd:000216940226000001": {
+    "first_seen": "2026-12-09",
+    "name": "Growing Together LLC",
+    "source": "Form D"
+  },
+  "formd:000216941226000001": {
+    "first_seen": "2026-12-09",
+    "name": "JONAIncorporated",
     "source": "Form D"
   },
   "yc:0security": {
@@ -11287,6 +11382,11 @@
   "yc:sintropix": {
     "first_seen": "2026-09-18",
     "name": "Sintropix",
+    "source": "YC"
+  },
+  "yc:sisyphus-labs": {
+    "first_seen": "2026-12-09",
+    "name": "Sisyphus Labs",
     "source": "YC"
   },
   "yc:skymerse": {
