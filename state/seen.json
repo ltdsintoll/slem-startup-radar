@@ -7954,6 +7954,11 @@
     "name": "MORETOMORROW LLC",
     "source": "Form D"
   },
+  "formd:000216725326000001": {
+    "first_seen": "2026-12-10",
+    "name": "Allen Wrench, Inc.",
+    "source": "Form D"
+  },
   "formd:000216726626000002": {
     "first_seen": "2026-12-04",
     "name": "Kihana, Inc.",
@@ -7977,6 +7982,16 @@
   "formd:000216734626000001": {
     "first_seen": "2026-12-02",
     "name": "X1 Wealth Technologies, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216735226000001": {
+    "first_seen": "2026-12-10",
+    "name": "Convex Research, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216735226000002": {
+    "first_seen": "2026-12-10",
+    "name": "Convex Research, Inc.",
     "source": "Form D"
   },
   "formd:000216738426000001": {
@@ -8164,6 +8179,11 @@
     "name": "Black Pearl Group Ltd",
     "source": "Form D"
   },
+  "formd:000216819226000002": {
+    "first_seen": "2026-12-10",
+    "name": "Black Pearl Group Ltd",
+    "source": "Form D"
+  },
   "formd:000216822826000001": {
     "first_seen": "2026-12-04",
     "name": "Barkley Home LLC",
@@ -8229,6 +8249,11 @@
     "name": "ExtRNA, Inc.",
     "source": "Form D"
   },
+  "formd:000216849426000001": {
+    "first_seen": "2026-12-10",
+    "name": "GNP Corp. /DE/",
+    "source": "Form D"
+  },
   "formd:000216857026000001": {
     "first_seen": "2026-12-07",
     "name": "Intelligent Talking Dog LLC",
@@ -8272,6 +8297,11 @@
   "formd:000216871326000001": {
     "first_seen": "2026-12-09",
     "name": "Hedgerow AI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216873026000001": {
+    "first_seen": "2026-12-10",
+    "name": "Mehu Inc.",
     "source": "Form D"
   },
   "formd:000216877526000001": {
@@ -8344,6 +8374,16 @@
     "name": "Cimpleit Technologies Inc.",
     "source": "Form D"
   },
+  "formd:000216936226000001": {
+    "first_seen": "2026-12-10",
+    "name": "Jumeau Holdings, LLC",
+    "source": "Form D"
+  },
+  "formd:000216936226000002": {
+    "first_seen": "2026-12-10",
+    "name": "Jumeau Holdings, LLC",
+    "source": "Form D"
+  },
   "formd:000216940226000001": {
     "first_seen": "2026-12-09",
     "name": "Growing Together LLC",
@@ -8352,6 +8392,51 @@
   "formd:000216941226000001": {
     "first_seen": "2026-12-09",
     "name": "JONAIncorporated",
+    "source": "Form D"
+  },
+  "formd:000216951726000001": {
+    "first_seen": "2026-12-10",
+    "name": "Ritchie Creek Estate, LLC",
+    "source": "Form D"
+  },
+  "formd:000216951926000001": {
+    "first_seen": "2026-12-10",
+    "name": "Ritchie Creek Vines, LLC",
+    "source": "Form D"
+  },
+  "formd:000216953726000001": {
+    "first_seen": "2026-12-10",
+    "name": "RCV Estate LLC",
+    "source": "Form D"
+  },
+  "formd:000216954226000002": {
+    "first_seen": "2026-12-10",
+    "name": "Atropos composites, Inc",
+    "source": "Form D"
+  },
+  "formd:000216954326000001": {
+    "first_seen": "2026-12-10",
+    "name": "Bell Oak Land Venture LLC",
+    "source": "Form D"
+  },
+  "formd:000216957326000001": {
+    "first_seen": "2026-12-10",
+    "name": "Withdrawal Film LLC",
+    "source": "Form D"
+  },
+  "formd:000216964126000001": {
+    "first_seen": "2026-12-10",
+    "name": "I BUILD X, INC.",
+    "source": "Form D"
+  },
+  "formd:000216973226000001": {
+    "first_seen": "2026-12-10",
+    "name": "Praeverus Corp",
+    "source": "Form D"
+  },
+  "formd:000216975926000001": {
+    "first_seen": "2026-12-10",
+    "name": "Chamberlain Group, LLC/MA",
     "source": "Form D"
   },
   "yc:0security": {

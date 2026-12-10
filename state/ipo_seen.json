@@ -1709,6 +1709,11 @@
     "name": "Latigo Biotherapeutics, Inc.",
     "stage": "Priced/IPO"
   },
+  "2057930": {
+    "first_seen": "2026-12-10",
+    "name": "CITYLIFE CREATOR Ltd",
+    "stage": "Filed"
+  },
   "2058007": {
     "first_seen": "2026-08-05",
     "name": "ECST Holdings Ltd",
@@ -1767,7 +1772,7 @@
   "2065636": {
     "first_seen": "2026-12-07",
     "name": "SOLV Energy, Inc.",
-    "stage": "Filed"
+    "stage": "Priced/IPO"
   },
   "2065708": {
     "first_seen": "2026-08-18",
@@ -2132,7 +2137,7 @@
   "2093536": {
     "first_seen": "2026-10-14",
     "name": "Arxis, Inc.",
-    "stage": "Filed"
+    "stage": "Priced/IPO"
   },
   "2093976": {
     "first_seen": "2026-07-24",
@@ -2203,6 +2208,11 @@
     "first_seen": "2026-07-24",
     "name": "Sin Lian Seng Construction",
     "stage": "Amending"
+  },
+  "2097702": {
+    "first_seen": "2026-12-10",
+    "name": "GOWell Energy Technology",
+    "stage": "Filed"
   },
   "2097725": {
     "first_seen": "2026-08-29",
@@ -2832,7 +2842,7 @@
   "2135148": {
     "first_seen": "2026-11-26",
     "name": "Kalohexis, Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2135163": {
     "first_seen": "2026-08-05",
@@ -3022,7 +3032,7 @@
   "2143673": {
     "first_seen": "2026-10-02",
     "name": "Uranium Royalty Corp.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2143850": {
     "first_seen": "2026-09-25",
@@ -3282,11 +3292,16 @@
   "2161470": {
     "first_seen": "2026-11-07",
     "name": "Holvek Technologies Corp",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2162540": {
     "first_seen": "2026-11-12",
     "name": "American Barrick Gold Corp",
+    "stage": "Filed"
+  },
+  "2163649": {
+    "first_seen": "2026-12-10",
+    "name": "Judys Acquisition",
     "stage": "Filed"
   },
   "2166322": {
