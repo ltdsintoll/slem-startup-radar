@@ -6329,6 +6329,11 @@
     "name": "Nadhi AI, Inc.",
     "source": "Form D"
   },
+  "formd:000216179926000001": {
+    "first_seen": "2026-12-11",
+    "name": "Fullbor Software Inc.",
+    "source": "Form D"
+  },
   "formd:000216180026000001": {
     "first_seen": "2026-11-27",
     "name": "Ube, Inc. /DE",
@@ -7864,6 +7869,11 @@
     "name": "Jerico Music LLC",
     "source": "Form D"
   },
+  "formd:000216694026000001": {
+    "first_seen": "2026-12-11",
+    "name": "Outmarket AI, Inc.",
+    "source": "Form D"
+  },
   "formd:000216694126000001": {
     "first_seen": "2026-12-02",
     "name": "We Are Out There Ltd Liability Co",
@@ -8084,9 +8094,29 @@
     "name": "Recast Systems Inc.",
     "source": "Form D"
   },
+  "formd:000216773226000001": {
+    "first_seen": "2026-12-11",
+    "name": "Odd Couple Broadway Ltd Liability Co",
+    "source": "Form D"
+  },
   "formd:000216774526000001": {
     "first_seen": "2026-12-02",
     "name": "BLINKTV INC",
+    "source": "Form D"
+  },
+  "formd:000216774526000002": {
+    "first_seen": "2026-12-11",
+    "name": "BLINKTV INC",
+    "source": "Form D"
+  },
+  "formd:000216776026000001": {
+    "first_seen": "2026-12-11",
+    "name": "Boxer Survey Group Holding LLC",
+    "source": "Form D"
+  },
+  "formd:000216777426000001": {
+    "first_seen": "2026-12-11",
+    "name": "SOULIX",
     "source": "Form D"
   },
   "formd:000216777726000001": {
@@ -8254,6 +8284,11 @@
     "name": "GNP Corp. /DE/",
     "source": "Form D"
   },
+  "formd:000216849426000002": {
+    "first_seen": "2026-12-11",
+    "name": "GNP Corp. /DE/",
+    "source": "Form D"
+  },
   "formd:000216857026000001": {
     "first_seen": "2026-12-07",
     "name": "Intelligent Talking Dog LLC",
@@ -8279,6 +8314,11 @@
     "name": "Plexera Networks, Inc",
     "source": "Form D"
   },
+  "formd:000216864726000001": {
+    "first_seen": "2026-12-11",
+    "name": "Aevitai, Inc.",
+    "source": "Form D"
+  },
   "formd:000216866326000001": {
     "first_seen": "2026-12-09",
     "name": "Epiphany AI Corp",
@@ -8297,6 +8337,11 @@
   "formd:000216871326000001": {
     "first_seen": "2026-12-09",
     "name": "Hedgerow AI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216872626000001": {
+    "first_seen": "2026-12-11",
+    "name": "GME ACTION LLC",
     "source": "Form D"
   },
   "formd:000216873026000001": {
@@ -8424,9 +8469,24 @@
     "name": "Withdrawal Film LLC",
     "source": "Form D"
   },
+  "formd:000216961626000001": {
+    "first_seen": "2026-12-11",
+    "name": "iR8 Tactical LLC",
+    "source": "Form D"
+  },
   "formd:000216964126000001": {
     "first_seen": "2026-12-10",
     "name": "I BUILD X, INC.",
+    "source": "Form D"
+  },
+  "formd:000216965126000001": {
+    "first_seen": "2026-12-11",
+    "name": "Vasco HQ Inc.",
+    "source": "Form D"
+  },
+  "formd:000216973126000001": {
+    "first_seen": "2026-12-11",
+    "name": "Convrsy, Inc.",
     "source": "Form D"
   },
   "formd:000216973226000001": {
@@ -8437,6 +8497,31 @@
   "formd:000216975926000001": {
     "first_seen": "2026-12-10",
     "name": "Chamberlain Group, LLC/MA",
+    "source": "Form D"
+  },
+  "formd:000216981426000001": {
+    "first_seen": "2026-12-11",
+    "name": "Stemonds Inc.",
+    "source": "Form D"
+  },
+  "formd:000216993526000001": {
+    "first_seen": "2026-12-11",
+    "name": "Talos Dataworks, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216994326000001": {
+    "first_seen": "2026-12-11",
+    "name": "Realty Force Technologies, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216995926000001": {
+    "first_seen": "2026-12-11",
+    "name": "Epic Ski Lakes, LLC",
+    "source": "Form D"
+  },
+  "formd:000216996226000001": {
+    "first_seen": "2026-12-11",
+    "name": "Akademia Master Minds LLC",
     "source": "Form D"
   },
   "yc:0security": {

@@ -20,24 +20,7 @@
   "320193": {
     "ticker": "AAPL",
     "company": "Apple Inc.",
-    "articles": [
-      {
-        "title": "Apple TV 4K ( 2026 ) Review : Is This Apple Best Streaming Device Yet ? ",
-        "url": "https://www.sakshipost.com/news/technology/apple-tv-4k-2026-review-apples-best-streaming-device-yet-483863",
-        "domain": "sakshipost.com",
-        "date": "2026-12-07",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Apple TV Near - Perfect 4 - Part Sci - Fi Series Is a Masterclass in Worldbuilding",
-        "url": "https://collider.com/foundation-apple-tv-sci-fi-genetic-dynasty-worldbuilding-masterclass/",
-        "domain": "collider.com",
-        "date": "2026-12-06",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      }
-    ],
-    "source": "gdelt"
+    "articles": [],
+    "source": "no-data"
   }
 }
