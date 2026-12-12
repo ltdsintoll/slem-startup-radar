@@ -8994,6 +8994,11 @@
     "name": "Bear",
     "source": "YC"
   },
+  "yc:before-health": {
+    "first_seen": "2026-12-12",
+    "name": "Before Health",
+    "source": "YC"
+  },
   "yc:belvedir": {
     "first_seen": "2026-07-24",
     "name": "Belvedir",
