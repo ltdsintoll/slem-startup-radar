@@ -8464,9 +8464,19 @@
     "name": "Bell Oak Land Venture LLC",
     "source": "Form D"
   },
+  "formd:000216957226000001": {
+    "first_seen": "2026-12-14",
+    "name": "3D-P3 LLC",
+    "source": "Form D"
+  },
   "formd:000216957326000001": {
     "first_seen": "2026-12-10",
     "name": "Withdrawal Film LLC",
+    "source": "Form D"
+  },
+  "formd:000216958926000001": {
+    "first_seen": "2026-12-14",
+    "name": "NeuroVance Deep TMS LLC",
     "source": "Form D"
   },
   "formd:000216961626000001": {
@@ -8482,6 +8492,11 @@
   "formd:000216965126000001": {
     "first_seen": "2026-12-11",
     "name": "Vasco HQ Inc.",
+    "source": "Form D"
+  },
+  "formd:000216969826000001": {
+    "first_seen": "2026-12-14",
+    "name": "Archimedes Vascular, Inc.",
     "source": "Form D"
   },
   "formd:000216973126000001": {
@@ -8504,6 +8519,16 @@
     "name": "Stemonds Inc.",
     "source": "Form D"
   },
+  "formd:000216989026000001": {
+    "first_seen": "2026-12-14",
+    "name": "ServeUS Holdings LLC",
+    "source": "Form D"
+  },
+  "formd:000216989526000001": {
+    "first_seen": "2026-12-14",
+    "name": "Veriti Intelligence, Inc",
+    "source": "Form D"
+  },
   "formd:000216993526000001": {
     "first_seen": "2026-12-11",
     "name": "Talos Dataworks, Inc.",
@@ -8522,6 +8547,11 @@
   "formd:000216996226000001": {
     "first_seen": "2026-12-11",
     "name": "Akademia Master Minds LLC",
+    "source": "Form D"
+  },
+  "formd:000216998626000001": {
+    "first_seen": "2026-12-14",
+    "name": "Nevermore UK Production Ltd Liability Co",
     "source": "Form D"
   },
   "yc:0security": {
@@ -11472,6 +11502,11 @@
   "yc:screenpipe": {
     "first_seen": "2026-07-24",
     "name": "screenpipe",
+    "source": "YC"
+  },
+  "yc:sculpta": {
+    "first_seen": "2026-12-14",
+    "name": "Sculpta",
     "source": "YC"
   },
   "yc:se3-labs": {
