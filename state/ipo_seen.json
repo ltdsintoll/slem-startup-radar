@@ -242,7 +242,7 @@
   "1490171": {
     "first_seen": "2026-11-24",
     "name": "Earlens Corp",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "1497253": {
     "first_seen": "2026-08-01",
@@ -393,6 +393,11 @@
     "first_seen": "2026-09-29",
     "name": "MED-X, INC.",
     "stage": "Amending"
+  },
+  "1621672": {
+    "first_seen": "2026-12-16",
+    "name": "Superplanet, Inc.",
+    "stage": "Filed"
   },
   "1622345": {
     "first_seen": "2026-07-29",
@@ -1067,6 +1072,11 @@
   "1912966": {
     "first_seen": "2026-07-24",
     "name": "REGENTIS BIOMATERIALS LTD.",
+    "stage": "Filed"
+  },
+  "1916241": {
+    "first_seen": "2026-12-16",
+    "name": "ParaZero Technologies Ltd.",
     "stage": "Filed"
   },
   "1916331": {

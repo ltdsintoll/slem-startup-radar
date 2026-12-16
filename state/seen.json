@@ -8039,6 +8039,11 @@
     "name": "Traversal Health, Inc.",
     "source": "Form D"
   },
+  "formd:000216747226000002": {
+    "first_seen": "2026-12-16",
+    "name": "Arrive Accounting, Inc.",
+    "source": "Form D"
+  },
   "formd:000216751126000001": {
     "first_seen": "2026-12-02",
     "name": "Gydeon Inc.",
@@ -8374,6 +8379,16 @@
     "name": "Vinetic, Inc.",
     "source": "Form D"
   },
+  "formd:000216892026000001": {
+    "first_seen": "2026-12-16",
+    "name": "Copal, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216892826000001": {
+    "first_seen": "2026-12-16",
+    "name": "Wild Fig, Inc.",
+    "source": "Form D"
+  },
   "formd:000216894726000001": {
     "first_seen": "2026-12-09",
     "name": "Hydro Acquisition LLC",
@@ -8437,6 +8452,11 @@
   "formd:000216941226000001": {
     "first_seen": "2026-12-09",
     "name": "JONAIncorporated",
+    "source": "Form D"
+  },
+  "formd:000216946626000001": {
+    "first_seen": "2026-12-16",
+    "name": "Quagga Health, Inc.",
     "source": "Form D"
   },
   "formd:000216951726000001": {
@@ -8519,6 +8539,16 @@
     "name": "Stemonds Inc.",
     "source": "Form D"
   },
+  "formd:000216986726000001": {
+    "first_seen": "2026-12-16",
+    "name": "Decato Inc.",
+    "source": "Form D"
+  },
+  "formd:000216987426000001": {
+    "first_seen": "2026-12-16",
+    "name": "Kismet Truck Supply LLC",
+    "source": "Form D"
+  },
   "formd:000216989026000001": {
     "first_seen": "2026-12-14",
     "name": "ServeUS Holdings LLC",
@@ -8527,6 +8557,11 @@
   "formd:000216989526000001": {
     "first_seen": "2026-12-14",
     "name": "Veriti Intelligence, Inc",
+    "source": "Form D"
+  },
+  "formd:000216992626000001": {
+    "first_seen": "2026-12-16",
+    "name": "Kenomic Inc.",
     "source": "Form D"
   },
   "formd:000216993526000001": {
@@ -8552,6 +8587,41 @@
   "formd:000216998626000001": {
     "first_seen": "2026-12-14",
     "name": "Nevermore UK Production Ltd Liability Co",
+    "source": "Form D"
+  },
+  "formd:000217002726000001": {
+    "first_seen": "2026-12-16",
+    "name": "Bolton Septic Parent, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217004326000001": {
+    "first_seen": "2026-12-16",
+    "name": "Ability.AI Inc.",
+    "source": "Form D"
+  },
+  "formd:000217027826000001": {
+    "first_seen": "2026-12-16",
+    "name": "Newport News URS Solutions, LLC",
+    "source": "Form D"
+  },
+  "formd:000217028026000001": {
+    "first_seen": "2026-12-16",
+    "name": "Lometrics Inc",
+    "source": "Form D"
+  },
+  "formd:000217033426000001": {
+    "first_seen": "2026-12-16",
+    "name": "Batch Buddy Inc.",
+    "source": "Form D"
+  },
+  "formd:000217039726000001": {
+    "first_seen": "2026-12-16",
+    "name": "OpenMotion AI, Inc",
+    "source": "Form D"
+  },
+  "formd:000217040426000001": {
+    "first_seen": "2026-12-16",
+    "name": "SafeLife Inc.",
     "source": "Form D"
   },
   "yc:0security": {
