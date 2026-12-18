@@ -49,6 +49,11 @@
     "name": "QDM International Inc.",
     "stage": "Amending"
   },
+  "1096296": {
+    "first_seen": "2026-12-18",
+    "name": "MINERALRITE Corp",
+    "stage": "Filed"
+  },
   "109657": {
     "first_seen": "2026-10-10",
     "name": "GT Biopharma, Inc.",
@@ -282,7 +287,7 @@
   "1527352": {
     "first_seen": "2026-09-04",
     "name": "Nexalin Technology, Inc.",
-    "stage": "Amending"
+    "stage": "Priced/IPO"
   },
   "1534154": {
     "first_seen": "2026-07-24",
@@ -332,6 +337,11 @@
   "1563568": {
     "first_seen": "2026-12-02",
     "name": "AZIO AI HOLDINGS, INC.",
+    "stage": "Filed"
+  },
+  "1569744": {
+    "first_seen": "2026-12-18",
+    "name": "ConsumerDirect, Inc",
     "stage": "Filed"
   },
   "1580149": {
@@ -643,6 +653,11 @@
     "first_seen": "2026-07-24",
     "name": "Reformation Inc.",
     "stage": "Priced/IPO"
+  },
+  "1787297": {
+    "first_seen": "2026-12-18",
+    "name": "Remix Therapeutics, Inc.",
+    "stage": "Filed"
   },
   "1787518": {
     "first_seen": "2026-07-24",
@@ -1152,7 +1167,7 @@
   "1938570": {
     "first_seen": "2026-11-10",
     "name": "Blue Laser Fusion, Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "1938571": {
     "first_seen": "2026-08-29",
@@ -1257,11 +1272,16 @@
   "1973276": {
     "first_seen": "2026-10-27",
     "name": "LIS Technologies Inc",
-    "stage": "Amending"
+    "stage": "Priced/IPO"
   },
   "1975940": {
     "first_seen": "2026-11-12",
     "name": "Fly-E Group, Inc.",
+    "stage": "Filed"
+  },
+  "1976695": {
+    "first_seen": "2026-12-18",
+    "name": "Mobile-health Network Solutions",
     "stage": "Filed"
   },
   "1976923": {
@@ -3322,7 +3342,7 @@
   "2159516": {
     "first_seen": "2026-10-28",
     "name": "Aupenheim Holdings Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2159678": {
     "first_seen": "2026-10-14",

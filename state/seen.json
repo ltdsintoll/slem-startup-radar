@@ -69,6 +69,11 @@
     "name": "Westrock Coffee Co",
     "source": "Form D"
   },
+  "formd:000112329226001703": {
+    "first_seen": "2026-12-18",
+    "name": "Rythm Health, Inc.",
+    "source": "Form D"
+  },
   "formd:000114036126037263": {
     "first_seen": "2026-09-22",
     "name": "OKEANOS HOLDINGS, INC.",
@@ -277,6 +282,16 @@
   "formd:000168316826007410": {
     "first_seen": "2026-09-25",
     "name": "Pao Brands Inc",
+    "source": "Form D"
+  },
+  "formd:000168556726000002": {
+    "first_seen": "2026-12-18",
+    "name": "EdenRoc Sciences LLC",
+    "source": "Form D"
+  },
+  "formd:000168556726000003": {
+    "first_seen": "2026-12-18",
+    "name": "EdenRoc Sciences LLC",
     "source": "Form D"
   },
   "formd:000168600026000001": {
@@ -3336,6 +3351,11 @@
   },
   "formd:000215047226000001": {
     "first_seen": "2026-08-26",
+    "name": "Opgate Inc.",
+    "source": "Form D"
+  },
+  "formd:000215047226000002": {
+    "first_seen": "2026-12-18",
     "name": "Opgate Inc.",
     "source": "Form D"
   },
@@ -8449,6 +8469,11 @@
     "name": "Nameplate Inc.",
     "source": "Form D"
   },
+  "formd:000216882626000001": {
+    "first_seen": "2026-12-18",
+    "name": "CUgentic Corp",
+    "source": "Form D"
+  },
   "formd:000216883726000001": {
     "first_seen": "2026-12-09",
     "name": "Bevrly Inc.",
@@ -8507,6 +8532,11 @@
   "formd:000216898126000001": {
     "first_seen": "2026-12-08",
     "name": "Deterministic Machines, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216898226000001": {
+    "first_seen": "2026-12-18",
+    "name": "TwinStar Entertainment, LLC",
     "source": "Form D"
   },
   "formd:000216904026000001": {
@@ -8729,6 +8759,11 @@
     "name": "Expora Therapeutics, Inc.",
     "source": "Form D"
   },
+  "formd:000217024426000001": {
+    "first_seen": "2026-12-18",
+    "name": "DealerCopilot.ai, Inc.",
+    "source": "Form D"
+  },
   "formd:000217024626000001": {
     "first_seen": "2026-12-17",
     "name": "Six Stone Jars Investments, LLC",
@@ -8749,6 +8784,11 @@
     "name": "Lometrics Inc",
     "source": "Form D"
   },
+  "formd:000217030726000001": {
+    "first_seen": "2026-12-18",
+    "name": "RECOVER WATER REVENUE, INC.",
+    "source": "Form D"
+  },
   "formd:000217033426000001": {
     "first_seen": "2026-12-16",
     "name": "Batch Buddy Inc.",
@@ -8757,6 +8797,11 @@
   "formd:000217034126000001": {
     "first_seen": "2026-12-16",
     "name": "Cauldrant, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217035026000001": {
+    "first_seen": "2026-12-18",
+    "name": "LUXOLIA LLC",
     "source": "Form D"
   },
   "formd:000217037226000001": {
@@ -8774,6 +8819,21 @@
     "name": "SafeLife Inc.",
     "source": "Form D"
   },
+  "formd:000217041626000001": {
+    "first_seen": "2026-12-18",
+    "name": "Pageport Inc.",
+    "source": "Form D"
+  },
+  "formd:000217044026000001": {
+    "first_seen": "2026-12-18",
+    "name": "Trulogik Inc.",
+    "source": "Form D"
+  },
+  "formd:000217050126000001": {
+    "first_seen": "2026-12-18",
+    "name": "Henry Humphry Holdings, LLC",
+    "source": "Form D"
+  },
   "formd:000217063126000001": {
     "first_seen": "2026-12-17",
     "name": "StringBee Inc.",
@@ -8789,14 +8849,44 @@
     "name": "Price Warrior Holdings, LP",
     "source": "Form D"
   },
+  "formd:000217072526000001": {
+    "first_seen": "2026-12-18",
+    "name": "Auraphase Inc.",
+    "source": "Form D"
+  },
   "formd:000217072626000001": {
     "first_seen": "2026-12-17",
     "name": "SOVRA AI, Inc.",
     "source": "Form D"
   },
+  "formd:000217076726000001": {
+    "first_seen": "2026-12-18",
+    "name": "Condra, Inc",
+    "source": "Form D"
+  },
   "formd:000217077026000001": {
     "first_seen": "2026-12-17",
     "name": "Deployment Company, Inc",
+    "source": "Form D"
+  },
+  "formd:000217077426000001": {
+    "first_seen": "2026-12-18",
+    "name": "VIP HEALTH CARDIO LLC",
+    "source": "Form D"
+  },
+  "formd:000217108126000001": {
+    "first_seen": "2026-12-18",
+    "name": "PulsePoint Gulf ASC, LLC",
+    "source": "Form D"
+  },
+  "formd:000217109326000001": {
+    "first_seen": "2026-12-18",
+    "name": "nudaLabs, LLC",
+    "source": "Form D"
+  },
+  "formd:000217111326000001": {
+    "first_seen": "2026-12-18",
+    "name": "Maine Hospitality Collective LLC",
     "source": "Form D"
   },
   "yc:0security": {
@@ -11209,6 +11299,11 @@
     "name": "Panacea",
     "source": "YC"
   },
+  "yc:pancake": {
+    "first_seen": "2026-12-18",
+    "name": "Pancake",
+    "source": "YC"
+  },
   "yc:pango": {
     "first_seen": "2026-07-24",
     "name": "Pango",
@@ -11287,6 +11382,11 @@
   "yc:petrichor-bio": {
     "first_seen": "2026-10-03",
     "name": "Petrichor Bio",
+    "source": "YC"
+  },
+  "yc:phase-robotics": {
+    "first_seen": "2026-12-18",
+    "name": "Phase Robotics",
     "source": "YC"
   },
   "yc:phone-harness": {
