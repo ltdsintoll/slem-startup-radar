@@ -8264,6 +8264,11 @@
     "name": "Internet Racing League, Inc.",
     "source": "Form D"
   },
+  "formd:000216789026000001": {
+    "first_seen": "2026-12-19",
+    "name": "Pr1me Healx Institute, LLC",
+    "source": "Form D"
+  },
   "formd:000216789426000001": {
     "first_seen": "2026-12-03",
     "name": "Bath City Holding Co",
@@ -8337,6 +8342,11 @@
   "formd:000216828326000001": {
     "first_seen": "2026-12-04",
     "name": "Renoverse AI, Corp",
+    "source": "Form D"
+  },
+  "formd:000216833726000001": {
+    "first_seen": "2026-12-19",
+    "name": "Hermes Vision, Inc.",
     "source": "Form D"
   },
   "formd:000216836426000001": {
@@ -8759,6 +8769,11 @@
     "name": "Expora Therapeutics, Inc.",
     "source": "Form D"
   },
+  "formd:000217023826000001": {
+    "first_seen": "2026-12-19",
+    "name": "Dash 2 Dynamics, Inc.",
+    "source": "Form D"
+  },
   "formd:000217024426000001": {
     "first_seen": "2026-12-18",
     "name": "DealerCopilot.ai, Inc.",
@@ -8819,6 +8834,11 @@
     "name": "SafeLife Inc.",
     "source": "Form D"
   },
+  "formd:000217041426000001": {
+    "first_seen": "2026-12-19",
+    "name": "Sir Inkwell's, Inc.",
+    "source": "Form D"
+  },
   "formd:000217041626000001": {
     "first_seen": "2026-12-18",
     "name": "Pageport Inc.",
@@ -8874,6 +8894,36 @@
     "name": "VIP HEALTH CARDIO LLC",
     "source": "Form D"
   },
+  "formd:000217082826000001": {
+    "first_seen": "2026-12-19",
+    "name": "Mondio Robotics, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217086826000001": {
+    "first_seen": "2026-12-19",
+    "name": "Pod Connect Inc",
+    "source": "Form D"
+  },
+  "formd:000217093526000001": {
+    "first_seen": "2026-12-19",
+    "name": "NAVA HEALTH HOLDINGS, INC",
+    "source": "Form D"
+  },
+  "formd:000217093826000001": {
+    "first_seen": "2026-12-19",
+    "name": "Hera Fine Jewelry, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217104326000001": {
+    "first_seen": "2026-12-19",
+    "name": "Mundane Systems, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217106526000001": {
+    "first_seen": "2026-12-19",
+    "name": "Uploading Lab, Inc.",
+    "source": "Form D"
+  },
   "formd:000217108126000001": {
     "first_seen": "2026-12-18",
     "name": "PulsePoint Gulf ASC, LLC",
@@ -8884,9 +8934,39 @@
     "name": "nudaLabs, LLC",
     "source": "Form D"
   },
+  "formd:000217109726000001": {
+    "first_seen": "2026-12-19",
+    "name": "Nomad Therapeutics LLC",
+    "source": "Form D"
+  },
   "formd:000217111326000001": {
     "first_seen": "2026-12-18",
     "name": "Maine Hospitality Collective LLC",
+    "source": "Form D"
+  },
+  "formd:000217113326000001": {
+    "first_seen": "2026-12-19",
+    "name": "Tikali, Corp.",
+    "source": "Form D"
+  },
+  "formd:000217115526000001": {
+    "first_seen": "2026-12-19",
+    "name": "ROOSTR INC",
+    "source": "Form D"
+  },
+  "formd:000217118726000001": {
+    "first_seen": "2026-12-19",
+    "name": "OmniBus, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217120326000001": {
+    "first_seen": "2026-12-19",
+    "name": "Paragility, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217124526000001": {
+    "first_seen": "2026-12-19",
+    "name": "Averion Analytics Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -9427,6 +9507,11 @@
   "yc:boxesdev": {
     "first_seen": "2026-09-29",
     "name": "Boxes.dev",
+    "source": "YC"
+  },
+  "yc:brookset": {
+    "first_seen": "2026-12-19",
+    "name": "Brookset",
     "source": "YC"
   },
   "yc:bryel": {

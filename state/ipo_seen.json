@@ -949,6 +949,11 @@
     "name": "Cycurion, Inc.",
     "stage": "Amending"
   },
+  "1871923": {
+    "first_seen": "2026-12-19",
+    "name": "Artios Pharma Ltd",
+    "stage": "Filed"
+  },
   "1873454": {
     "first_seen": "2026-11-19",
     "name": "Ruanyun Edai Technology Inc.",
@@ -1667,7 +1672,7 @@
   "2044241": {
     "first_seen": "2026-11-25",
     "name": "TryHard Holdings Ltd",
-    "stage": "Filed"
+    "stage": "Priced/IPO"
   },
   "2044950": {
     "first_seen": "2026-10-10",
@@ -2117,7 +2122,7 @@
   "2088223": {
     "first_seen": "2026-11-14",
     "name": "ELT Design Holdings Ltd",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2088286": {
     "first_seen": "2026-08-08",
@@ -2609,6 +2614,11 @@
     "name": "Southern Cross Acquisition I Corp.",
     "stage": "Priced/IPO"
   },
+  "2116411": {
+    "first_seen": "2026-12-19",
+    "name": "Neksai Inc.",
+    "stage": "Filed"
+  },
   "2116517": {
     "first_seen": "2026-09-29",
     "name": "MNBS Acquisition Corp.",
@@ -2827,7 +2837,7 @@
   "2131613": {
     "first_seen": "2026-08-22",
     "name": "CoVolt Power, Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2131813": {
     "first_seen": "2026-10-07",
@@ -2892,7 +2902,7 @@
   "2134106": {
     "first_seen": "2026-09-12",
     "name": "Meey Global Corp",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2134856": {
     "first_seen": "2026-07-27",
@@ -3283,6 +3293,11 @@
     "first_seen": "2026-09-24",
     "name": "Frazier Life Sciences Acquisition Corp. II",
     "stage": "Priced/IPO"
+  },
+  "2153984": {
+    "first_seen": "2026-12-19",
+    "name": "Diagonal Therapeutics, Inc.",
+    "stage": "Filed"
   },
   "2154056": {
     "first_seen": "2026-09-29",
