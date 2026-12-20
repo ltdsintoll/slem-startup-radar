@@ -2,8 +2,49 @@
   "1045810": {
     "ticker": "NVDA",
     "company": "NVIDIA CORP",
-    "articles": [],
-    "source": "no-data"
+    "articles": [
+      {
+        "title": "The Nvidia scandal is coming for the Trump administration",
+        "url": "https://news.wjct.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration",
+        "domain": "news.wjct.org",
+        "date": "2026-12-19",
+        "sentiment_label": "негатив",
+        "sentiment_score": -1
+      },
+      {
+        "title": "Nvidia shares some details and faces more questions on Jensen Huang reinstatement as CEO",
+        "url": "https://mymotherlode.com/news/national/11401053/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo.html",
+        "domain": "mymotherlode.com",
+        "date": "2026-12-19",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Nvidia board consulted US national security officials before Huang return | HOT 96 | The Tri State # 1 Hit Music Station",
+        "url": "https://hot96.com/2026/12/18/nvidia-board-consulted-us-national-security-officials-before-huangs-return/",
+        "domain": "hot96.com",
+        "date": "2026-12-19",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Nvidia quarterly report came with warnings for investors",
+        "url": "https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors",
+        "domain": "mashable.com",
+        "date": "2026-12-19",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Nvidia board consulted US national security officials before Huang return | 100 . 7 MIX - FM | Today Hit Music",
+        "url": "https://mymixfm.com/2026/12/18/nvidia-board-consulted-us-national-security-officials-before-huangs-return/",
+        "domain": "mymixfm.com",
+        "date": "2026-12-19",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      }
+    ],
+    "source": "gdelt"
   },
   "1321655": {
     "ticker": "PLTR",
