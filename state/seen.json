@@ -1,4 +1,9 @@
 {
+  "formd:000090514826005412": {
+    "first_seen": "2026-12-21",
+    "name": "Fodere Inc.",
+    "source": "Form D"
+  },
   "formd:000091228226001417": {
     "first_seen": "2026-11-03",
     "name": "Geomorphic AI",
@@ -12,6 +17,11 @@
   "formd:000092963826004073": {
     "first_seen": "2026-10-29",
     "name": "Trellis Bioscience, Inc.",
+    "source": "Form D"
+  },
+  "formd:000092963826004760": {
+    "first_seen": "2026-12-21",
+    "name": "HYFIX SPATIAL INTELLIGENCE INC",
     "source": "Form D"
   },
   "formd:000095010326016191": {
@@ -222,6 +232,11 @@
   "formd:000149315226046749": {
     "first_seen": "2026-10-13",
     "name": "Julong Holding Ltd",
+    "source": "Form D"
+  },
+  "formd:000149315226057568": {
+    "first_seen": "2026-12-21",
+    "name": "Strategic Moving Partners Holdings, LLC",
     "source": "Form D"
   },
   "formd:000151841926000006": {
@@ -487,6 +502,11 @@
   "formd:000187166126000001": {
     "first_seen": "2026-09-01",
     "name": "CivicPlus Holdings, LLC",
+    "source": "Form D"
+  },
+  "formd:000187927226000004": {
+    "first_seen": "2026-12-21",
+    "name": "Kaivalya Ventures Inc.",
     "source": "Form D"
   },
   "formd:000188667026000001": {
@@ -839,6 +859,11 @@
     "name": "Receipts Depositary Corp",
     "source": "Form D"
   },
+  "formd:000204457226000005": {
+    "first_seen": "2026-12-21",
+    "name": "Overstory Health, Inc.",
+    "source": "Form D"
+  },
   "formd:000204518726000001": {
     "first_seen": "2026-11-25",
     "name": "Esque Collective, Inc.",
@@ -1177,6 +1202,11 @@
   "formd:000210190226000002": {
     "first_seen": "2026-11-30",
     "name": "FormationQ, Inc.",
+    "source": "Form D"
+  },
+  "formd:000210195426000001": {
+    "first_seen": "2026-12-21",
+    "name": "PhaseFront Inc.",
     "source": "Form D"
   },
   "formd:000210205926000001": {
@@ -4699,6 +4729,11 @@
     "name": "OrchestrateX Inc",
     "source": "Form D"
   },
+  "formd:000215529326000001": {
+    "first_seen": "2026-12-21",
+    "name": "Gaingels Bharat Semi LLC",
+    "source": "Form D"
+  },
   "formd:000215534226000001": {
     "first_seen": "2026-09-24",
     "name": "Future42, Inc.",
@@ -7799,6 +7834,11 @@
     "name": "PCM GL Holdings, LP",
     "source": "Form D"
   },
+  "formd:000216653326000001": {
+    "first_seen": "2026-12-21",
+    "name": "Gaingels Marble LLC",
+    "source": "Form D"
+  },
   "formd:000216657426000001": {
     "first_seen": "2026-11-25",
     "name": "Life Impact Partners 43 LLC",
@@ -7877,6 +7917,11 @@
   "formd:000216663126000001": {
     "first_seen": "2026-11-25",
     "name": "Gradies, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216663426000001": {
+    "first_seen": "2026-12-21",
+    "name": "Evolve Veterinary Care, Inc",
     "source": "Form D"
   },
   "formd:000216665526000001": {
@@ -8237,6 +8282,11 @@
   "formd:000216777726000001": {
     "first_seen": "2026-12-03",
     "name": "Aethera House, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216777926000001": {
+    "first_seen": "2026-12-21",
+    "name": "RoadGame, Inc.",
     "source": "Form D"
   },
   "formd:000216778326000001": {
@@ -8914,6 +8964,16 @@
     "name": "Hera Fine Jewelry, Inc.",
     "source": "Form D"
   },
+  "formd:000217098326000001": {
+    "first_seen": "2026-12-21",
+    "name": "SiTera Inc.",
+    "source": "Form D"
+  },
+  "formd:000217102526000001": {
+    "first_seen": "2026-12-21",
+    "name": "Cadenza AI, Inc.",
+    "source": "Form D"
+  },
   "formd:000217104326000001": {
     "first_seen": "2026-12-19",
     "name": "Mundane Systems, Inc.",
@@ -8944,6 +9004,11 @@
     "name": "Maine Hospitality Collective LLC",
     "source": "Form D"
   },
+  "formd:000217112826000001": {
+    "first_seen": "2026-12-21",
+    "name": "Eubiosis Labs Inc.",
+    "source": "Form D"
+  },
   "formd:000217113326000001": {
     "first_seen": "2026-12-19",
     "name": "Tikali, Corp.",
@@ -8952,6 +9017,11 @@
   "formd:000217115526000001": {
     "first_seen": "2026-12-19",
     "name": "ROOSTR INC",
+    "source": "Form D"
+  },
+  "formd:000217118026000001": {
+    "first_seen": "2026-12-21",
+    "name": "Grace Care Navigation Services, Inc",
     "source": "Form D"
   },
   "formd:000217118726000001": {
@@ -8967,6 +9037,16 @@
   "formd:000217124526000001": {
     "first_seen": "2026-12-19",
     "name": "Averion Analytics Inc.",
+    "source": "Form D"
+  },
+  "formd:000217125026000001": {
+    "first_seen": "2026-12-21",
+    "name": "Kara I, a series of Capitalize Investments LLC",
+    "source": "Form D"
+  },
+  "formd:000217125726000001": {
+    "first_seen": "2026-12-21",
+    "name": "Unrivaled III, a series of Capitalize Investments LLC",
     "source": "Form D"
   },
   "yc:0security": {
