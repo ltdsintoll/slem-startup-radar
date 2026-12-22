@@ -99,6 +99,16 @@
     "name": "RUI Holdings Inc",
     "source": "Form D"
   },
+  "formd:000119312526505818": {
+    "first_seen": "2026-12-22",
+    "name": "Payward, Inc.",
+    "source": "Form D"
+  },
+  "formd:000119312526505839": {
+    "first_seen": "2026-12-22",
+    "name": "Payward, Inc.",
+    "source": "Form D"
+  },
   "formd:000121390026101515": {
     "first_seen": "2026-09-21",
     "name": "Tenon Medical, Inc.",
@@ -349,6 +359,11 @@
     "name": "TBC - The Boring Co",
     "source": "Form D"
   },
+  "formd:000174613926000003": {
+    "first_seen": "2026-12-22",
+    "name": "Auron Therapeutics, Inc.",
+    "source": "Form D"
+  },
   "formd:000174903626000002": {
     "first_seen": "2026-10-21",
     "name": "Cognixion Corp",
@@ -387,6 +402,11 @@
   "formd:000176250426000002": {
     "first_seen": "2026-12-17",
     "name": "North Texas Renal Management VIII, LLC",
+    "source": "Form D"
+  },
+  "formd:000176678426000003": {
+    "first_seen": "2026-12-22",
+    "name": "Mediar Therapeutics, Inc.",
     "source": "Form D"
   },
   "formd:000177056926000002": {
@@ -1617,6 +1637,11 @@
   "formd:000214222126000001": {
     "first_seen": "2026-08-04",
     "name": "Weatherwave Space, Inc.",
+    "source": "Form D"
+  },
+  "formd:000214233226000001": {
+    "first_seen": "2026-12-22",
+    "name": "Flood Control Broadway Ltd Liability Co",
     "source": "Form D"
   },
   "formd:000214237726000001": {
@@ -8394,6 +8419,11 @@
     "name": "Renoverse AI, Corp",
     "source": "Form D"
   },
+  "formd:000216828426000001": {
+    "first_seen": "2026-12-22",
+    "name": "Helios Core Holding, Inc.",
+    "source": "Form D"
+  },
   "formd:000216833726000001": {
     "first_seen": "2026-12-19",
     "name": "Hermes Vision, Inc.",
@@ -8617,6 +8647,11 @@
   "formd:000216922226000001": {
     "first_seen": "2026-12-09",
     "name": "Cimpleit Technologies Inc.",
+    "source": "Form D"
+  },
+  "formd:000216925826000001": {
+    "first_seen": "2026-12-22",
+    "name": "World of Hurt Inc.",
     "source": "Form D"
   },
   "formd:000216936226000001": {
@@ -8919,6 +8954,11 @@
     "name": "Price Warrior Holdings, LP",
     "source": "Form D"
   },
+  "formd:000217071626000001": {
+    "first_seen": "2026-12-22",
+    "name": "PAPERCUT STUDIOS INC",
+    "source": "Form D"
+  },
   "formd:000217072526000001": {
     "first_seen": "2026-12-18",
     "name": "Auraphase Inc.",
@@ -9017,6 +9057,11 @@
   "formd:000217115526000001": {
     "first_seen": "2026-12-19",
     "name": "ROOSTR INC",
+    "source": "Form D"
+  },
+  "formd:000217115726000001": {
+    "first_seen": "2026-12-22",
+    "name": "Vice Versa Holdings LLC",
     "source": "Form D"
   },
   "formd:000217118026000001": {
