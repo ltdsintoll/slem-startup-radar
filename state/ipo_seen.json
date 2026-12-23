@@ -337,7 +337,7 @@
   "1563568": {
     "first_seen": "2026-12-02",
     "name": "AZIO AI HOLDINGS, INC.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "1569744": {
     "first_seen": "2026-12-18",
@@ -1062,6 +1062,11 @@
   "1896212": {
     "first_seen": "2026-09-09",
     "name": "CDT Equity Inc.",
+    "stage": "Filed"
+  },
+  "1898722": {
+    "first_seen": "2026-12-23",
+    "name": "Modern Mining Technology Corp.",
     "stage": "Filed"
   },
   "1900851": {
@@ -2287,7 +2292,7 @@
   "2097702": {
     "first_seen": "2026-12-10",
     "name": "GOWell Energy Technology",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2097725": {
     "first_seen": "2026-08-29",
@@ -2379,6 +2384,11 @@
     "name": "Tarsier Pharma Ltd.",
     "stage": "Amending"
   },
+  "2102972": {
+    "first_seen": "2026-12-23",
+    "name": "FF Global Holdings Ltd",
+    "stage": "Amending"
+  },
   "2103076": {
     "first_seen": "2026-10-10",
     "name": "OPAY Ltd",
@@ -2462,7 +2472,7 @@
   "2108686": {
     "first_seen": "2026-11-14",
     "name": "CloudDepots Holdings Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "2109616": {
     "first_seen": "2026-08-13",
@@ -2518,6 +2528,11 @@
     "first_seen": "2026-09-19",
     "name": "Nscale plc",
     "stage": "Amending"
+  },
+  "2110730": {
+    "first_seen": "2026-12-23",
+    "name": "Forest One Network Enterprise Sdn. Bhd.",
+    "stage": "Filed"
   },
   "2111009": {
     "first_seen": "2026-11-05",
@@ -3047,6 +3062,11 @@
   "2140700": {
     "first_seen": "2026-07-24",
     "name": "Hoya Acquisition Corp. I",
+    "stage": "Filed"
+  },
+  "2140859": {
+    "first_seen": "2026-12-23",
+    "name": "Talawar Tx Inc.",
     "stage": "Filed"
   },
   "2141084": {

@@ -14,6 +14,11 @@
     "name": "ARC Medical Inc.",
     "source": "Form D"
   },
+  "formd:000091228226001726": {
+    "first_seen": "2026-12-23",
+    "name": "ATHENA GOLD CORP",
+    "source": "Form D"
+  },
   "formd:000092963826004073": {
     "first_seen": "2026-10-29",
     "name": "Trellis Bioscience, Inc.",
@@ -132,6 +137,11 @@
   "formd:000121390026109190": {
     "first_seen": "2026-10-14",
     "name": "Tempest Therapeutics, Inc.",
+    "source": "Form D"
+  },
+  "formd:000123025226000004": {
+    "first_seen": "2026-12-23",
+    "name": "ExaGrid Systems, Inc.",
     "source": "Form D"
   },
   "formd:000123191926001227": {
@@ -794,6 +804,11 @@
     "name": "Ascertain Systems, Inc.",
     "source": "Form D"
   },
+  "formd:000201774726000001": {
+    "first_seen": "2026-12-23",
+    "name": "BloomTrak, Inc.",
+    "source": "Form D"
+  },
   "formd:000202010426000001": {
     "first_seen": "2026-11-19",
     "name": "BANIQL CORP.",
@@ -1267,6 +1282,11 @@
   "formd:000210531326000002": {
     "first_seen": "2026-10-28",
     "name": "Eye Level Mobile Inc.",
+    "source": "Form D"
+  },
+  "formd:000210537326000004": {
+    "first_seen": "2026-12-23",
+    "name": "Proof of Act Co",
     "source": "Form D"
   },
   "formd:000210630226000002": {
@@ -6119,6 +6139,11 @@
     "name": "Exotics Network, Inc.",
     "source": "Form D"
   },
+  "formd:000216036926000002": {
+    "first_seen": "2026-12-23",
+    "name": "Exotics Network, Inc.",
+    "source": "Form D"
+  },
   "formd:000216038226000001": {
     "first_seen": "2026-10-16",
     "name": "Mercer MotorWorks, Inc.",
@@ -8764,6 +8789,16 @@
     "name": "Stemonds Inc.",
     "source": "Form D"
   },
+  "formd:000216983026000001": {
+    "first_seen": "2026-12-23",
+    "name": "Marmalade Industries Inc.",
+    "source": "Form D"
+  },
+  "formd:000216983026000002": {
+    "first_seen": "2026-12-23",
+    "name": "Marmalade Industries Inc.",
+    "source": "Form D"
+  },
   "formd:000216985826000001": {
     "first_seen": "2026-12-16",
     "name": "Hedge & Snow Enterprises LLC",
@@ -9084,14 +9119,54 @@
     "name": "Averion Analytics Inc.",
     "source": "Form D"
   },
+  "formd:000217124626000001": {
+    "first_seen": "2026-12-23",
+    "name": "Abscopex Inc.",
+    "source": "Form D"
+  },
   "formd:000217125026000001": {
     "first_seen": "2026-12-21",
     "name": "Kara I, a series of Capitalize Investments LLC",
     "source": "Form D"
   },
+  "formd:000217125126000001": {
+    "first_seen": "2026-12-23",
+    "name": "Hadden Cybernetics Inc.",
+    "source": "Form D"
+  },
   "formd:000217125726000001": {
     "first_seen": "2026-12-21",
     "name": "Unrivaled III, a series of Capitalize Investments LLC",
+    "source": "Form D"
+  },
+  "formd:000217138426000001": {
+    "first_seen": "2026-12-23",
+    "name": "Point01 Biosciences Inc.",
+    "source": "Form D"
+  },
+  "formd:000217139026000001": {
+    "first_seen": "2026-12-23",
+    "name": "MANTENLIS CAPITAL LLC",
+    "source": "Form D"
+  },
+  "formd:000217159926000001": {
+    "first_seen": "2026-12-23",
+    "name": "Drop Shot Divas LLC",
+    "source": "Form D"
+  },
+  "formd:000217167826000001": {
+    "first_seen": "2026-12-23",
+    "name": "Blobit, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217169526000001": {
+    "first_seen": "2026-12-23",
+    "name": "Qwestly, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217170026000001": {
+    "first_seen": "2026-12-23",
+    "name": "Springphy AI, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -12039,6 +12114,11 @@
     "name": "Salesgraph",
     "source": "YC"
   },
+  "yc:satorus-group": {
+    "first_seen": "2026-12-23",
+    "name": "Satorus Group",
+    "source": "YC"
+  },
   "yc:saudara-ai": {
     "first_seen": "2026-07-24",
     "name": "Saudara AI",
@@ -12077,6 +12157,11 @@
   "yc:sentient-os": {
     "first_seen": "2026-08-25",
     "name": "Sentient OS",
+    "source": "YC"
+  },
+  "yc:sesa": {
+    "first_seen": "2026-12-23",
+    "name": "SESA",
     "source": "YC"
   },
   "yc:shepherd-3": {

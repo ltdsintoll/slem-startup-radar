@@ -4,44 +4,44 @@
     "company": "NVIDIA CORP",
     "articles": [
       {
-        "title": "The Nvidia scandal is coming for the Trump administration",
-        "url": "https://news.wjct.org/2026-12-18/the-nvidia-scandal-is-coming-for-the-trump-administration",
-        "domain": "news.wjct.org",
-        "date": "2026-12-19",
+        "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+        "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+        "domain": "reflector.com",
+        "date": "2026-12-22",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Apple Has Left Nvidia Behind in 2026 . Is the AI King Losing Its Crown ? ",
+        "url": "https://www.aol.com/articles/apple-left-nvidia-behind-2026-173355000.html",
+        "domain": "aol.com",
+        "date": "2026-12-22",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "  I let you down  | Embattled NVIDIA CEO Jensen Huang pens holiday letter to employees",
+        "url": "https://www.whas11.com/article/news/nation-world/nvidia-ceo-jensen-huang-holiday-letter-to-employees/507-6de75a59-3945-4ac0-a9f9-efc324aaae7f",
+        "domain": "whas11.com",
+        "date": "2026-12-22",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Why AMD and Nvidia shares plunged after US export controls",
+        "url": "https://news.az/news/why-amd-and-nvidia-shares-plunged-after-us-export-controls",
+        "domain": "news.az",
+        "date": "2026-12-22",
         "sentiment_label": "негатив",
         "sentiment_score": -1
       },
       {
-        "title": "Nvidia shares some details and faces more questions on Jensen Huang reinstatement as CEO",
-        "url": "https://mymotherlode.com/news/national/11401053/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo.html",
-        "domain": "mymotherlode.com",
-        "date": "2026-12-19",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Nvidia board consulted US national security officials before Huang return | HOT 96 | The Tri State # 1 Hit Music Station",
-        "url": "https://hot96.com/2026/12/18/nvidia-board-consulted-us-national-security-officials-before-huangs-return/",
-        "domain": "hot96.com",
-        "date": "2026-12-19",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Nvidia quarterly report came with warnings for investors",
-        "url": "https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors",
-        "domain": "mashable.com",
-        "date": "2026-12-19",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Nvidia board consulted US national security officials before Huang return | 100 . 7 MIX - FM | Today Hit Music",
-        "url": "https://mymixfm.com/2026/12/18/nvidia-board-consulted-us-national-security-officials-before-huangs-return/",
-        "domain": "mymixfm.com",
-        "date": "2026-12-19",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
+        "title": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
+        "url": "http://www.indiagazette.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal",
+        "domain": "indiagazette.com",
+        "date": "2026-12-22",
+        "sentiment_label": "негатив",
+        "sentiment_score": -1
       }
     ],
     "source": "gdelt"
