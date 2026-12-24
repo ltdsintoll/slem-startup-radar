@@ -8879,6 +8879,11 @@
     "name": "Farm Profit Manager, Inc.",
     "source": "Form D"
   },
+  "formd:000217018526000001": {
+    "first_seen": "2026-12-24",
+    "name": "VectLoad Inc.",
+    "source": "Form D"
+  },
   "formd:000217018826000001": {
     "first_seen": "2026-12-17",
     "name": "CSV Rythm Health II LLC",
@@ -8969,6 +8974,16 @@
     "name": "Trulogik Inc.",
     "source": "Form D"
   },
+  "formd:000217045126000001": {
+    "first_seen": "2026-12-24",
+    "name": "Cuanto AI Inc",
+    "source": "Form D"
+  },
+  "formd:000217049326000001": {
+    "first_seen": "2026-12-24",
+    "name": "ENGINE LABS INC",
+    "source": "Form D"
+  },
   "formd:000217050126000001": {
     "first_seen": "2026-12-18",
     "name": "Henry Humphry Holdings, LLC",
@@ -9009,6 +9024,16 @@
     "name": "Condra, Inc",
     "source": "Form D"
   },
+  "formd:000217076726000002": {
+    "first_seen": "2026-12-24",
+    "name": "Condra, Inc",
+    "source": "Form D"
+  },
+  "formd:000217076726000004": {
+    "first_seen": "2026-12-24",
+    "name": "Condra, Inc",
+    "source": "Form D"
+  },
   "formd:000217077026000001": {
     "first_seen": "2026-12-17",
     "name": "Deployment Company, Inc",
@@ -9027,6 +9052,11 @@
   "formd:000217086826000001": {
     "first_seen": "2026-12-19",
     "name": "Pod Connect Inc",
+    "source": "Form D"
+  },
+  "formd:000217093426000001": {
+    "first_seen": "2026-12-24",
+    "name": "Key Ortho, Inc.",
     "source": "Form D"
   },
   "formd:000217093526000001": {
@@ -9089,6 +9119,11 @@
     "name": "Tikali, Corp.",
     "source": "Form D"
   },
+  "formd:000217114726000002": {
+    "first_seen": "2026-12-24",
+    "name": "Siftsy, LLC",
+    "source": "Form D"
+  },
   "formd:000217115526000001": {
     "first_seen": "2026-12-19",
     "name": "ROOSTR INC",
@@ -9139,6 +9174,11 @@
     "name": "Unrivaled III, a series of Capitalize Investments LLC",
     "source": "Form D"
   },
+  "formd:000217136926000001": {
+    "first_seen": "2026-12-24",
+    "name": "NZE, LLC",
+    "source": "Form D"
+  },
   "formd:000217138426000001": {
     "first_seen": "2026-12-23",
     "name": "Point01 Biosciences Inc.",
@@ -9147,6 +9187,11 @@
   "formd:000217139026000001": {
     "first_seen": "2026-12-23",
     "name": "MANTENLIS CAPITAL LLC",
+    "source": "Form D"
+  },
+  "formd:000217145626000001": {
+    "first_seen": "2026-12-24",
+    "name": "Healthcare Automation Services Inc.",
     "source": "Form D"
   },
   "formd:000217159926000001": {
@@ -9159,6 +9204,11 @@
     "name": "Blobit, Inc.",
     "source": "Form D"
   },
+  "formd:000217169426000001": {
+    "first_seen": "2026-12-24",
+    "name": "EVPWR Bplus LLC",
+    "source": "Form D"
+  },
   "formd:000217169526000001": {
     "first_seen": "2026-12-23",
     "name": "Qwestly, Inc.",
@@ -9167,6 +9217,31 @@
   "formd:000217170026000001": {
     "first_seen": "2026-12-23",
     "name": "Springphy AI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217175126000001": {
+    "first_seen": "2026-12-24",
+    "name": "Imagen Wilmot Support Services, LLC",
+    "source": "Form D"
+  },
+  "formd:000217178226000001": {
+    "first_seen": "2026-12-24",
+    "name": "Thetic, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217194626000001": {
+    "first_seen": "2026-12-24",
+    "name": "Wise Sovereign Technologies LLC",
+    "source": "Form D"
+  },
+  "formd:000217199326000001": {
+    "first_seen": "2026-12-24",
+    "name": "Go Vitalize Inc.",
+    "source": "Form D"
+  },
+  "formd:000217203926000001": {
+    "first_seen": "2026-12-24",
+    "name": "Henosis Technologies LLC",
     "source": "Form D"
   },
   "yc:0security": {
@@ -11127,6 +11202,11 @@
   "yc:mass-magnetics": {
     "first_seen": "2026-08-15",
     "name": "Mass Magnetics",
+    "source": "YC"
+  },
+  "yc:mayter": {
+    "first_seen": "2026-12-24",
+    "name": "Mayter",
     "source": "YC"
   },
   "yc:melso": {
