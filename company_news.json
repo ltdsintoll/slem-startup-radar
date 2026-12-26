@@ -4,44 +4,20 @@
     "company": "NVIDIA CORP",
     "articles": [
       {
-        "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
-        "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
-        "domain": "reflector.com",
-        "date": "2026-12-22",
+        "title": "Former Nvidia customer Megaspeed to face criminal charges",
+        "url": "https://www.wvtm13.com/article/nvidia-chip-smuggling-case-megaspeed-singapore-charges/74793524",
+        "domain": "wvtm13.com",
+        "date": "2026-12-25",
         "sentiment_label": "нейтрально",
         "sentiment_score": 0
       },
       {
-        "title": "Apple Has Left Nvidia Behind in 2026 . Is the AI King Losing Its Crown ? ",
-        "url": "https://www.aol.com/articles/apple-left-nvidia-behind-2026-173355000.html",
-        "domain": "aol.com",
-        "date": "2026-12-22",
+        "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
+        "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+        "domain": "livemint.com",
+        "date": "2026-12-25",
         "sentiment_label": "нейтрально",
         "sentiment_score": 0
-      },
-      {
-        "title": "  I let you down  | Embattled NVIDIA CEO Jensen Huang pens holiday letter to employees",
-        "url": "https://www.whas11.com/article/news/nation-world/nvidia-ceo-jensen-huang-holiday-letter-to-employees/507-6de75a59-3945-4ac0-a9f9-efc324aaae7f",
-        "domain": "whas11.com",
-        "date": "2026-12-22",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Why AMD and Nvidia shares plunged after US export controls",
-        "url": "https://news.az/news/why-amd-and-nvidia-shares-plunged-after-us-export-controls",
-        "domain": "news.az",
-        "date": "2026-12-22",
-        "sentiment_label": "негатив",
-        "sentiment_score": -1
-      },
-      {
-        "title": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
-        "url": "http://www.indiagazette.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal",
-        "domain": "indiagazette.com",
-        "date": "2026-12-22",
-        "sentiment_label": "негатив",
-        "sentiment_score": -1
       }
     ],
     "source": "gdelt"
@@ -61,7 +37,48 @@
   "320193": {
     "ticker": "AAPL",
     "company": "Apple Inc.",
-    "articles": [],
-    "source": "no-data"
+    "articles": [
+      {
+        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | Maldon and Burnham Standard",
+        "url": "https://www.maldonandburnhamstandard.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
+        "domain": "maldonandburnhamstandard.co.uk",
+        "date": "2026-12-26",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | Braintree and Witham Times",
+        "url": "https://www.braintreeandwithamtimes.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
+        "domain": "braintreeandwithamtimes.co.uk",
+        "date": "2026-12-26",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | The Westmorland Gazette",
+        "url": "https://www.thewestmorlandgazette.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
+        "domain": "thewestmorlandgazette.co.uk",
+        "date": "2026-12-26",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | Clacton and Frinton Gazette",
+        "url": "https://www.clactonandfrintongazette.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
+        "domain": "clactonandfrintongazette.co.uk",
+        "date": "2026-12-26",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      },
+      {
+        "title": "Apple , Google or Garmin smartwatches - the best for 2027",
+        "url": "https://www.burytimes.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
+        "domain": "burytimes.co.uk",
+        "date": "2026-12-26",
+        "sentiment_label": "нейтрально",
+        "sentiment_score": 0
+      }
+    ],
+    "source": "gdelt"
   }
 }
