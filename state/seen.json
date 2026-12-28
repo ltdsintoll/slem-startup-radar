@@ -1,4 +1,14 @@
 {
+  "formd:000079756426000001": {
+    "first_seen": "2026-12-28",
+    "name": "HST Global, Inc.",
+    "source": "Form D"
+  },
+  "formd:000079756426000002": {
+    "first_seen": "2026-12-28",
+    "name": "HST Global, Inc.",
+    "source": "Form D"
+  },
   "formd:000090514826005412": {
     "first_seen": "2026-12-21",
     "name": "Fodere Inc.",
@@ -319,6 +329,11 @@
     "name": "Pao Brands Inc",
     "source": "Form D"
   },
+  "formd:000168316826009783": {
+    "first_seen": "2026-12-28",
+    "name": "IVe, Inc.",
+    "source": "Form D"
+  },
   "formd:000168556726000002": {
     "first_seen": "2026-12-18",
     "name": "EdenRoc Sciences LLC",
@@ -452,6 +467,11 @@
   "formd:000178656926000004": {
     "first_seen": "2026-12-17",
     "name": "North Texas Renal Management IX, LLC",
+    "source": "Form D"
+  },
+  "formd:000179251626000005": {
+    "first_seen": "2026-12-28",
+    "name": "Recess Digital, Inc.",
     "source": "Form D"
   },
   "formd:000179424026000001": {
@@ -612,6 +632,11 @@
   "formd:000194738326000004": {
     "first_seen": "2026-10-06",
     "name": "ROXBERRY NATURALS, INC.",
+    "source": "Form D"
+  },
+  "formd:000194843226000005": {
+    "first_seen": "2026-12-28",
+    "name": "PCG-Designer, Inc.",
     "source": "Form D"
   },
   "formd:000195184426000005": {
@@ -779,6 +804,11 @@
     "name": "CHERUB TECHNOLOGIES, INC.",
     "source": "Form D"
   },
+  "formd:000200825126000003": {
+    "first_seen": "2026-12-28",
+    "name": "NIMBLE PRECISION, INC.",
+    "source": "Form D"
+  },
   "formd:000201161726000019": {
     "first_seen": "2026-09-17",
     "name": "SIERRA INTERNATIONAL NETWORK INC",
@@ -787,6 +817,11 @@
   "formd:000201395826000004": {
     "first_seen": "2026-10-06",
     "name": "PDW Holdings, Inc.",
+    "source": "Form D"
+  },
+  "formd:000201439326000005": {
+    "first_seen": "2026-12-28",
+    "name": "CodeRabbit Inc.",
     "source": "Form D"
   },
   "formd:000201541926000001": {
@@ -8584,6 +8619,11 @@
     "name": "Nameplate Inc.",
     "source": "Form D"
   },
+  "formd:000216879426000001": {
+    "first_seen": "2026-12-28",
+    "name": "Infercloud, Inc.",
+    "source": "Form D"
+  },
   "formd:000216882626000001": {
     "first_seen": "2026-12-18",
     "name": "CUgentic Corp",
@@ -8737,6 +8777,11 @@
   "formd:000216957326000001": {
     "first_seen": "2026-12-10",
     "name": "Withdrawal Film LLC",
+    "source": "Form D"
+  },
+  "formd:000216957626000001": {
+    "first_seen": "2026-12-28",
+    "name": "Zentrik Co",
     "source": "Form D"
   },
   "formd:000216958926000001": {
@@ -9019,6 +9064,11 @@
     "name": "SOVRA AI, Inc.",
     "source": "Form D"
   },
+  "formd:000217075426000001": {
+    "first_seen": "2026-12-28",
+    "name": "MOTHERBEAN, Inc.",
+    "source": "Form D"
+  },
   "formd:000217076726000001": {
     "first_seen": "2026-12-18",
     "name": "Condra, Inc",
@@ -9077,6 +9127,16 @@
   "formd:000217102526000001": {
     "first_seen": "2026-12-21",
     "name": "Cadenza AI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217102526000004": {
+    "first_seen": "2026-12-28",
+    "name": "Cadenza AI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217104226000001": {
+    "first_seen": "2026-12-28",
+    "name": "PLAY SCORE INC.",
     "source": "Form D"
   },
   "formd:000217104326000001": {
@@ -9189,6 +9249,11 @@
     "name": "MANTENLIS CAPITAL LLC",
     "source": "Form D"
   },
+  "formd:000217143526000001": {
+    "first_seen": "2026-12-28",
+    "name": "Gaingels YC F26 LLC",
+    "source": "Form D"
+  },
   "formd:000217145626000001": {
     "first_seen": "2026-12-24",
     "name": "Healthcare Automation Services Inc.",
@@ -9234,14 +9299,34 @@
     "name": "Wise Sovereign Technologies LLC",
     "source": "Form D"
   },
+  "formd:000217198926000001": {
+    "first_seen": "2026-12-28",
+    "name": "Vertical Future Inc.",
+    "source": "Form D"
+  },
   "formd:000217199326000001": {
     "first_seen": "2026-12-24",
     "name": "Go Vitalize Inc.",
     "source": "Form D"
   },
+  "formd:000217202226000001": {
+    "first_seen": "2026-12-28",
+    "name": "Thedex Inc.",
+    "source": "Form D"
+  },
   "formd:000217203926000001": {
     "first_seen": "2026-12-24",
     "name": "Henosis Technologies LLC",
+    "source": "Form D"
+  },
+  "formd:000217205526000001": {
+    "first_seen": "2026-12-28",
+    "name": "Testudo Global, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217207026000001": {
+    "first_seen": "2026-12-28",
+    "name": "Atlas Machina Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -12504,6 +12589,11 @@
     "name": "Sutrix",
     "source": "YC"
   },
+  "yc:swarmageddon": {
+    "first_seen": "2026-12-28",
+    "name": "Swarmageddon",
+    "source": "YC"
+  },
   "yc:synapse-semiconductor": {
     "first_seen": "2026-07-27",
     "name": "Synapse Semiconductor",
@@ -12667,6 +12757,11 @@
   "yc:topos": {
     "first_seen": "2026-10-24",
     "name": "Topos",
+    "source": "YC"
+  },
+  "yc:torque": {
+    "first_seen": "2026-12-28",
+    "name": "Torque",
     "source": "YC"
   },
   "yc:torus": {
