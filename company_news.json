@@ -2,25 +2,8 @@
   "1045810": {
     "ticker": "NVDA",
     "company": "NVIDIA CORP",
-    "articles": [
-      {
-        "title": "Former Nvidia customer Megaspeed to face criminal charges",
-        "url": "https://www.wvtm13.com/article/nvidia-chip-smuggling-case-megaspeed-singapore-charges/74793524",
-        "domain": "wvtm13.com",
-        "date": "2026-12-25",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
-        "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
-        "domain": "livemint.com",
-        "date": "2026-12-25",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      }
-    ],
-    "source": "gdelt"
+    "articles": [],
+    "source": "no-data"
   },
   "1321655": {
     "ticker": "PLTR",
@@ -31,54 +14,46 @@
   "789019": {
     "ticker": "MSFT",
     "company": "MICROSOFT CORP",
-    "articles": [],
-    "source": "no-data"
-  },
-  "320193": {
-    "ticker": "AAPL",
-    "company": "Apple Inc.",
     "articles": [
       {
-        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | Maldon and Burnham Standard",
-        "url": "https://www.maldonandburnhamstandard.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
-        "domain": "maldonandburnhamstandard.co.uk",
-        "date": "2026-12-26",
+        "title": "Legal Aid of North Carolina tests Microsoft AI tool after funding cuts",
+        "url": "https://www.wunc.org/politics/2026-12-29/legal-aid-nc-ai-copilot",
+        "domain": "wunc.org",
+        "date": "2026-12-29",
+        "sentiment_label": "негатив",
+        "sentiment_score": -1
+      },
+      {
+        "title": "AI to reach Indias small businesses in 2027 the way UPI did : Microsoft India President",
+        "url": "https://www.livemint.com/technology/ai-to-reach-indias-small-businesses-in-2027-the-way-upi-did-microsoft-india-president-11798543810215.html",
+        "domain": "livemint.com",
+        "date": "2026-12-29",
         "sentiment_label": "нейтрально",
         "sentiment_score": 0
       },
       {
-        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | Braintree and Witham Times",
-        "url": "https://www.braintreeandwithamtimes.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
-        "domain": "braintreeandwithamtimes.co.uk",
-        "date": "2026-12-26",
+        "title": "Alphabet vs . Microsoft : Here the Better Artificial Intelligence ( AI ) Stock to Buy With $10 , 000 Right Now",
+        "url": "https://www.aol.com/articles/alphabet-vs-microsoft-heres-better-104302000.html",
+        "domain": "aol.com",
+        "date": "2026-12-29",
         "sentiment_label": "нейтрально",
         "sentiment_score": 0
       },
       {
-        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | The Westmorland Gazette",
-        "url": "https://www.thewestmorlandgazette.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
-        "domain": "thewestmorlandgazette.co.uk",
-        "date": "2026-12-26",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Apple , Google or Garmin smartwatches - the best for 2027 | Clacton and Frinton Gazette",
-        "url": "https://www.clactonandfrintongazette.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
-        "domain": "clactonandfrintongazette.co.uk",
-        "date": "2026-12-26",
-        "sentiment_label": "нейтрально",
-        "sentiment_score": 0
-      },
-      {
-        "title": "Apple , Google or Garmin smartwatches - the best for 2027",
-        "url": "https://www.burytimes.co.uk/news/national/uk-today/26845871.apple-google-garmin-smartwatches---best-2027/",
-        "domain": "burytimes.co.uk",
-        "date": "2026-12-26",
+        "title": "AI coding agents work better and cheaper when you fire their boss , Microsoft tests suggest",
+        "url": "https://cedarnews.net/newstasks/1364451/ai-coding-agents-work-better-cheaper-when/",
+        "domain": "cedarnews.net",
+        "date": "2026-12-29",
         "sentiment_label": "нейтрально",
         "sentiment_score": 0
       }
     ],
     "source": "gdelt"
+  },
+  "320193": {
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "articles": [],
+    "source": "no-data"
   }
 }

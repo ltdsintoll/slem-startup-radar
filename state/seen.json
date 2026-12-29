@@ -1179,6 +1179,11 @@
     "name": "Brimstone Grill Inc.",
     "source": "Form D"
   },
+  "formd:000208576626000001": {
+    "first_seen": "2026-12-29",
+    "name": "Breakout Platforms, Inc.",
+    "source": "Form D"
+  },
   "formd:000208625926000002": {
     "first_seen": "2026-11-13",
     "name": "ANDROMEDA ROBOTICS, INC.",
@@ -1289,6 +1294,11 @@
     "name": "PrimoSure, LLC",
     "source": "Form D"
   },
+  "formd:000210243326000005": {
+    "first_seen": "2026-12-29",
+    "name": "Relterra LLC",
+    "source": "Form D"
+  },
   "formd:000210246826000001": {
     "first_seen": "2026-07-28",
     "name": "SRO Album LLC",
@@ -1327,6 +1337,11 @@
   "formd:000210630226000002": {
     "first_seen": "2026-11-19",
     "name": "EARTHX Ltd",
+    "source": "Form D"
+  },
+  "formd:000210630626000001": {
+    "first_seen": "2026-12-29",
+    "name": "FIVE DISCOVERY Corp",
     "source": "Form D"
   },
   "formd:000210926926000005": {
@@ -4822,6 +4837,11 @@
   "formd:000215534926000001": {
     "first_seen": "2026-09-17",
     "name": "Atari S.A.",
+    "source": "Form D"
+  },
+  "formd:000215535426000003": {
+    "first_seen": "2026-12-29",
+    "name": "Terrace Systems, Inc.",
     "source": "Form D"
   },
   "formd:000215538326000001": {
@@ -9249,6 +9269,11 @@
     "name": "MANTENLIS CAPITAL LLC",
     "source": "Form D"
   },
+  "formd:000217139826000001": {
+    "first_seen": "2026-12-29",
+    "name": "EnKorp, Inc.",
+    "source": "Form D"
+  },
   "formd:000217143526000001": {
     "first_seen": "2026-12-28",
     "name": "Gaingels YC F26 LLC",
@@ -9284,6 +9309,16 @@
     "name": "Springphy AI, Inc.",
     "source": "Form D"
   },
+  "formd:000217171726000001": {
+    "first_seen": "2026-12-29",
+    "name": "Belle Creek LLC",
+    "source": "Form D"
+  },
+  "formd:000217172626000001": {
+    "first_seen": "2026-12-29",
+    "name": "Kiau Technologies PBC",
+    "source": "Form D"
+  },
   "formd:000217175126000001": {
     "first_seen": "2026-12-24",
     "name": "Imagen Wilmot Support Services, LLC",
@@ -9314,6 +9349,46 @@
     "name": "Thedex Inc.",
     "source": "Form D"
   },
+  "formd:000217203726000007": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
+  "formd:000217203726000009": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
+  "formd:000217203726000010": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
+  "formd:000217203726000011": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
+  "formd:000217203726000013": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
+  "formd:000217203726000014": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
+  "formd:000217203726000015": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
+  "formd:000217203726000016": {
+    "first_seen": "2026-12-29",
+    "name": "Clear Vision Holding LLC 1",
+    "source": "Form D"
+  },
   "formd:000217203926000001": {
     "first_seen": "2026-12-24",
     "name": "Henosis Technologies LLC",
@@ -9327,6 +9402,11 @@
   "formd:000217207026000001": {
     "first_seen": "2026-12-28",
     "name": "Atlas Machina Inc.",
+    "source": "Form D"
+  },
+  "formd:000217213026000001": {
+    "first_seen": "2026-12-29",
+    "name": "withCORI, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -9597,6 +9677,11 @@
   "yc:archangel-health": {
     "first_seen": "2026-09-30",
     "name": "Archangel Health",
+    "source": "YC"
+  },
+  "yc:archean-sciences": {
+    "first_seen": "2026-12-29",
+    "name": "Archean Sciences",
     "source": "YC"
   },
   "yc:archer": {
@@ -10037,6 +10122,11 @@
   "yc:click": {
     "first_seen": "2026-08-06",
     "name": "Click",
+    "source": "YC"
+  },
+  "yc:cloudfield": {
+    "first_seen": "2026-12-29",
+    "name": "Cloudfield",
     "source": "YC"
   },
   "yc:clusy-inc": {
@@ -10722,6 +10812,11 @@
   "yc:hexa": {
     "first_seen": "2026-07-24",
     "name": "Hexa",
+    "source": "YC"
+  },
+  "yc:hexera": {
+    "first_seen": "2026-12-29",
+    "name": "Hexera",
     "source": "YC"
   },
   "yc:heyclicky": {
