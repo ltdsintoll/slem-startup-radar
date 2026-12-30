@@ -484,6 +484,11 @@
     "name": "RaySecur Inc.",
     "source": "Form D"
   },
+  "formd:000180497226000001": {
+    "first_seen": "2026-12-30",
+    "name": "Better Meat Co.",
+    "source": "Form D"
+  },
   "formd:000180569826000001": {
     "first_seen": "2026-10-06",
     "name": "EIKONOKLASTES THERAPEUTICS, INC.",
@@ -537,6 +542,11 @@
   "formd:000185588826000005": {
     "first_seen": "2026-07-24",
     "name": "ASCENDIA PHARMACEUTICALS, INC.",
+    "source": "Form D"
+  },
+  "formd:000186335926000003": {
+    "first_seen": "2026-12-30",
+    "name": "Lumen Energy, Inc.",
     "source": "Form D"
   },
   "formd:000186450426000002": {
@@ -739,6 +749,11 @@
     "name": "Key Proteo, Inc.",
     "source": "Form D"
   },
+  "formd:000197813026000001": {
+    "first_seen": "2026-12-30",
+    "name": "BusRight, Inc.",
+    "source": "Form D"
+  },
   "formd:000197920726000004": {
     "first_seen": "2026-09-18",
     "name": "UrgentIQ Inc.",
@@ -757,6 +772,11 @@
   "formd:000198164426000004": {
     "first_seen": "2026-10-30",
     "name": "BROWN, BROWN & BROWN, INC.",
+    "source": "Form D"
+  },
+  "formd:000199388626000002": {
+    "first_seen": "2026-12-30",
+    "name": "Collective Liquidity, Inc.",
     "source": "Form D"
   },
   "formd:000199534926000004": {
@@ -2137,6 +2157,11 @@
   "formd:000214684626000002": {
     "first_seen": "2026-09-22",
     "name": "G1 Veriflow LLC",
+    "source": "Form D"
+  },
+  "formd:000214695726000002": {
+    "first_seen": "2026-12-30",
+    "name": "Langley Health Inc.",
     "source": "Form D"
   },
   "formd:000214696326000001": {
@@ -7114,6 +7139,11 @@
     "name": "Vuelta Holdings LP",
     "source": "Form D"
   },
+  "formd:000216322326000001": {
+    "first_seen": "2026-12-30",
+    "name": "ShiftIQ Corp",
+    "source": "Form D"
+  },
   "formd:000216324626000002": {
     "first_seen": "2026-12-17",
     "name": "Power Elements, Inc.",
@@ -7171,6 +7201,11 @@
   },
   "formd:000216352626000001": {
     "first_seen": "2026-11-04",
+    "name": "House Fly Home Services, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216352626000002": {
+    "first_seen": "2026-12-30",
     "name": "House Fly Home Services, Inc.",
     "source": "Form D"
   },
@@ -7832,6 +7867,11 @@
   "formd:000216607426000001": {
     "first_seen": "2026-11-24",
     "name": "US Strategic Resources, Inc.",
+    "source": "Form D"
+  },
+  "formd:000216610426000001": {
+    "first_seen": "2026-12-30",
+    "name": "TruLine Labs Inc.",
     "source": "Form D"
   },
   "formd:000216612226000001": {
@@ -9407,6 +9447,36 @@
   "formd:000217213026000001": {
     "first_seen": "2026-12-29",
     "name": "withCORI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217219026000001": {
+    "first_seen": "2026-12-30",
+    "name": "Kharabela Ventures Inc",
+    "source": "Form D"
+  },
+  "formd:000217220426000001": {
+    "first_seen": "2026-12-30",
+    "name": "Doghouse Labs inc",
+    "source": "Form D"
+  },
+  "formd:000217228526000001": {
+    "first_seen": "2026-12-30",
+    "name": "DuBOIS FAMILY CHICAGO Ltd LIABILITY Co",
+    "source": "Form D"
+  },
+  "formd:000217232026000001": {
+    "first_seen": "2026-12-30",
+    "name": "ReflexIQ Inc.",
+    "source": "Form D"
+  },
+  "formd:000217236626000001": {
+    "first_seen": "2026-12-30",
+    "name": "Integrated Medical Professionals Advancing Cardiovascular Treatment, LLC",
+    "source": "Form D"
+  },
+  "formd:000217247926000001": {
+    "first_seen": "2026-12-30",
+    "name": "Mochi Love, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
