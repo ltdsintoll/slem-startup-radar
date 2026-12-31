@@ -9444,6 +9444,21 @@
     "name": "Atlas Machina Inc.",
     "source": "Form D"
   },
+  "formd:000217207226000001": {
+    "first_seen": "2026-12-31",
+    "name": "Gravity Haus Palisades, LLC",
+    "source": "Form D"
+  },
+  "formd:000217209426000001": {
+    "first_seen": "2026-12-31",
+    "name": "Drovar, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217212226000001": {
+    "first_seen": "2026-12-31",
+    "name": "forEVA Inc.",
+    "source": "Form D"
+  },
   "formd:000217213026000001": {
     "first_seen": "2026-12-29",
     "name": "withCORI, Inc.",
@@ -9452,6 +9467,21 @@
   "formd:000217219026000001": {
     "first_seen": "2026-12-30",
     "name": "Kharabela Ventures Inc",
+    "source": "Form D"
+  },
+  "formd:000217219026000002": {
+    "first_seen": "2026-12-31",
+    "name": "Kharabela Ventures Inc",
+    "source": "Form D"
+  },
+  "formd:000217219326000001": {
+    "first_seen": "2026-12-31",
+    "name": "Case Labs Technologies, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217220226000001": {
+    "first_seen": "2026-12-31",
+    "name": "WF Performance Beverages LLC",
     "source": "Form D"
   },
   "formd:000217220426000001": {
@@ -9474,9 +9504,64 @@
     "name": "Integrated Medical Professionals Advancing Cardiovascular Treatment, LLC",
     "source": "Form D"
   },
+  "formd:000217239226000001": {
+    "first_seen": "2026-12-31",
+    "name": "DraftyAI, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217243326000001": {
+    "first_seen": "2026-12-31",
+    "name": "INCEPTION ROBOTICS, INC.",
+    "source": "Form D"
+  },
+  "formd:000217246526000001": {
+    "first_seen": "2026-12-31",
+    "name": "Scalafai, Inc.",
+    "source": "Form D"
+  },
   "formd:000217247926000001": {
     "first_seen": "2026-12-30",
     "name": "Mochi Love, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217249226000003": {
+    "first_seen": "2026-12-31",
+    "name": "Welara Capital Partners LLC Series 9",
+    "source": "Form D"
+  },
+  "formd:000217251326000001": {
+    "first_seen": "2026-12-31",
+    "name": "Edison Lithium Corp.",
+    "source": "Form D"
+  },
+  "formd:000217254626000001": {
+    "first_seen": "2026-12-31",
+    "name": "Sidocel, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217261126000001": {
+    "first_seen": "2026-12-31",
+    "name": "Didati Inc.",
+    "source": "Form D"
+  },
+  "formd:000217261226000001": {
+    "first_seen": "2026-12-31",
+    "name": "NitinX, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217261226000002": {
+    "first_seen": "2026-12-31",
+    "name": "NitinX, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217265326000001": {
+    "first_seen": "2026-12-31",
+    "name": "TPH Advisory Partners LLC",
+    "source": "Form D"
+  },
+  "formd:000217271626000001": {
+    "first_seen": "2026-12-31",
+    "name": "Ethos Medical, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -11927,6 +12012,11 @@
   "yc:papaya": {
     "first_seen": "2026-09-15",
     "name": "Papaya",
+    "source": "YC"
+  },
+  "yc:paradigm-machines": {
+    "first_seen": "2026-12-31",
+    "name": "Paradigm Machines",
     "source": "YC"
   },
   "yc:parasma": {

@@ -157,7 +157,7 @@
   "1342958": {
     "first_seen": "2026-12-09",
     "name": "KUSTOM ENTERTAINMENT, INC.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "1357671": {
     "first_seen": "2026-07-24",
@@ -614,6 +614,11 @@
     "name": "Zeta Network Group",
     "stage": "Amending"
   },
+  "1752828": {
+    "first_seen": "2026-12-31",
+    "name": "Celularity Inc",
+    "stage": "Filed"
+  },
   "1756064": {
     "first_seen": "2026-07-24",
     "name": "Our Bond, Inc.",
@@ -622,7 +627,7 @@
   "1759186": {
     "first_seen": "2026-07-24",
     "name": "Z Squared Inc.",
-    "stage": "Filed"
+    "stage": "Amending"
   },
   "1763950": {
     "first_seen": "2026-12-25",
@@ -1857,7 +1862,7 @@
   "2064307": {
     "first_seen": "2026-11-21",
     "name": "ContextLogic Holdings Inc.",
-    "stage": "Amending"
+    "stage": "Priced/IPO"
   },
   "2064551": {
     "first_seen": "2026-07-28",
@@ -2063,6 +2068,11 @@
     "first_seen": "2026-07-24",
     "name": "BOA Acquisition Corp. II",
     "stage": "Priced/IPO"
+  },
+  "2080335": {
+    "first_seen": "2026-12-31",
+    "name": "TY AM Group (Holdings) Ltd",
+    "stage": "Amending"
   },
   "2080577": {
     "first_seen": "2026-09-02",
@@ -3249,6 +3259,11 @@
     "name": "Londonla Inc.",
     "stage": "Amending"
   },
+  "2146981": {
+    "first_seen": "2026-12-31",
+    "name": "A.D.A.M. Innovations Corp",
+    "stage": "Filed"
+  },
   "2147219": {
     "first_seen": "2026-08-07",
     "name": "Rainier Acquisition Corp",
@@ -3519,9 +3534,19 @@
     "name": "Lavenzia Corp",
     "stage": "Filed"
   },
+  "2167374": {
+    "first_seen": "2026-12-31",
+    "name": "Siris Performance Acquisition Corp.",
+    "stage": "Filed"
+  },
   "2168935": {
     "first_seen": "2026-12-11",
     "name": "KeySavings Bancorp, Inc.",
+    "stage": "Filed"
+  },
+  "2169250": {
+    "first_seen": "2026-12-31",
+    "name": "BAIGU YAN INC.",
     "stage": "Filed"
   },
   "2171217": {
