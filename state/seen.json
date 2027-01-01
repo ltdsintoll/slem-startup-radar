@@ -7979,6 +7979,11 @@
     "name": "PCM GL Holdings, LP",
     "source": "Form D"
   },
+  "formd:000216653126000001": {
+    "first_seen": "2027-01-01",
+    "name": "Gaingels Superfiber LLC",
+    "source": "Form D"
+  },
   "formd:000216653326000001": {
     "first_seen": "2026-12-21",
     "name": "Gaingels Marble LLC",
@@ -8604,6 +8609,11 @@
     "name": "ExtRNA, Inc.",
     "source": "Form D"
   },
+  "formd:000216847926000001": {
+    "first_seen": "2027-01-01",
+    "name": "Gaingels Trossen LLC",
+    "source": "Form D"
+  },
   "formd:000216849426000001": {
     "first_seen": "2026-12-10",
     "name": "GNP Corp. /DE/",
@@ -8714,6 +8724,11 @@
     "name": "Vinetic, Inc.",
     "source": "Form D"
   },
+  "formd:000216890826000001": {
+    "first_seen": "2027-01-01",
+    "name": "KnowData AI, Inc.",
+    "source": "Form D"
+  },
   "formd:000216892026000001": {
     "first_seen": "2026-12-16",
     "name": "Copal, Inc.",
@@ -8797,6 +8812,11 @@
   "formd:000216941226000001": {
     "first_seen": "2026-12-09",
     "name": "JONAIncorporated",
+    "source": "Form D"
+  },
+  "formd:000216944526000001": {
+    "first_seen": "2027-01-01",
+    "name": "Gaingels Arbor Energy LLC",
     "source": "Form D"
   },
   "formd:000216946626000001": {
@@ -8977,6 +8997,11 @@
   "formd:000217012226000001": {
     "first_seen": "2026-12-16",
     "name": "Advisar, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217015526000001": {
+    "first_seen": "2027-01-01",
+    "name": "KDZ Holdings, LLC",
     "source": "Form D"
   },
   "formd:000217017526000001": {
@@ -9294,6 +9319,11 @@
     "name": "Unrivaled III, a series of Capitalize Investments LLC",
     "source": "Form D"
   },
+  "formd:000217131726000001": {
+    "first_seen": "2027-01-01",
+    "name": "Darkshift Inc.",
+    "source": "Form D"
+  },
   "formd:000217136926000001": {
     "first_seen": "2026-12-24",
     "name": "NZE, LLC",
@@ -9369,9 +9399,19 @@
     "name": "Thetic, Inc.",
     "source": "Form D"
   },
+  "formd:000217179926000001": {
+    "first_seen": "2027-01-01",
+    "name": "BURRO EXPLORATIONS LLC",
+    "source": "Form D"
+  },
   "formd:000217194626000001": {
     "first_seen": "2026-12-24",
     "name": "Wise Sovereign Technologies LLC",
+    "source": "Form D"
+  },
+  "formd:000217197626000001": {
+    "first_seen": "2027-01-01",
+    "name": "Stoopa AI, Inc.",
     "source": "Form D"
   },
   "formd:000217198926000001": {
@@ -9509,9 +9549,19 @@
     "name": "DraftyAI, Inc.",
     "source": "Form D"
   },
+  "formd:000217242226000001": {
+    "first_seen": "2027-01-01",
+    "name": "Alefitt, Inc.",
+    "source": "Form D"
+  },
   "formd:000217243326000001": {
     "first_seen": "2026-12-31",
     "name": "INCEPTION ROBOTICS, INC.",
+    "source": "Form D"
+  },
+  "formd:000217246426000001": {
+    "first_seen": "2027-01-01",
+    "name": "All Purpose AI Holdings, PBC",
     "source": "Form D"
   },
   "formd:000217246526000001": {
@@ -9529,6 +9579,11 @@
     "name": "Welara Capital Partners LLC Series 9",
     "source": "Form D"
   },
+  "formd:000217249826000001": {
+    "first_seen": "2027-01-01",
+    "name": "MOBC Hoops LLC",
+    "source": "Form D"
+  },
   "formd:000217251326000001": {
     "first_seen": "2026-12-31",
     "name": "Edison Lithium Corp.",
@@ -9537,6 +9592,11 @@
   "formd:000217254626000001": {
     "first_seen": "2026-12-31",
     "name": "Sidocel, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217260826000001": {
+    "first_seen": "2027-01-01",
+    "name": "Claims Concierge Inc.",
     "source": "Form D"
   },
   "formd:000217261126000001": {
@@ -9554,14 +9614,34 @@
     "name": "NitinX, Inc.",
     "source": "Form D"
   },
+  "formd:000217262626000001": {
+    "first_seen": "2027-01-01",
+    "name": "Scylos Inc.",
+    "source": "Form D"
+  },
   "formd:000217265326000001": {
     "first_seen": "2026-12-31",
     "name": "TPH Advisory Partners LLC",
     "source": "Form D"
   },
+  "formd:000217265526000001": {
+    "first_seen": "2027-01-01",
+    "name": "GAVINEX BIOPHARMA, INC.",
+    "source": "Form D"
+  },
   "formd:000217271626000001": {
     "first_seen": "2026-12-31",
     "name": "Ethos Medical, Inc.",
+    "source": "Form D"
+  },
+  "formd:000217274626000001": {
+    "first_seen": "2027-01-01",
+    "name": "Parity Sports Inc.",
+    "source": "Form D"
+  },
+  "formd:000217294226000001": {
+    "first_seen": "2027-01-01",
+    "name": "weaive, Inc.",
     "source": "Form D"
   },
   "yc:0security": {
@@ -11422,6 +11502,11 @@
   "yc:litmus-hiring": {
     "first_seen": "2026-07-24",
     "name": "Litmus",
+    "source": "YC"
+  },
+  "yc:loandock": {
+    "first_seen": "2027-01-01",
+    "name": "Loandock",
     "source": "YC"
   },
   "yc:locke": {
